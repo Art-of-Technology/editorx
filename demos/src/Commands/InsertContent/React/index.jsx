@@ -1,14 +1,14 @@
 import './styles.scss'
 
-import { Image } from '@tiptap/extension-image'
-import Link from '@tiptap/extension-link'
-import { Color, TextStyle } from '@tiptap/extension-text-style'
-import { EditorProvider, useCurrentEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { Image } from '@editorx/extension-image'
+import Link from '@editorx/extension-link'
+import { Color, TextStyle } from '@editorx/extension-text-style'
+import { EditorProvider, useCurrentEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React, { useCallback } from 'react'
 
 const htmlContent = `
-  <h1><a href="https://tiptap.dev/">Tiptap</a></h1>
+  <h1><a href="https://editorx.dev/">Tiptap</a></h1>
   <p><strong>Hello World</strong></p>
   <p>This is a paragraph<br />with a break.</p>
   <p>And this is some additional string content.</p>

@@ -29,7 +29,7 @@ export function debug() {
   // @ts-ignore
   sendData('source', window.source)
 
-  waitUntilElementExists('.tiptap', element => {
+  waitUntilElementExists('.editorx', element => {
     // @ts-ignore
     const editor = element.editor
 

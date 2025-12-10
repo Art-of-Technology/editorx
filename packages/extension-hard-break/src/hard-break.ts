@@ -1,4 +1,4 @@
-import { mergeAttributes, Node } from '@tiptap/core'
+import { mergeAttributes, Node } from '@editorx/core'
 
 export interface HardBreakOptions {
   /**
@@ -16,7 +16,7 @@ export interface HardBreakOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     hardBreak: {
       /**
@@ -30,7 +30,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to insert hard breaks.
- * @see https://www.tiptap.dev/api/nodes/hard-break
+ * @see https://editorx.dev/api/nodes/hard-break
  */
 export const HardBreak = Node.create<HardBreakOptions>({
   name: 'hardBreak',

@@ -1,12 +1,12 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Heading from '@tiptap/extension-heading'
-import { ListKit } from '@tiptap/extension-list'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import Twitch from '@tiptap/extension-twitch'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Heading from '@editorx/extension-heading'
+import { ListKit } from '@editorx/extension-list'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import Twitch from '@editorx/extension-twitch'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 const MenuBar = ({ editor }) => {

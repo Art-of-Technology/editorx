@@ -1,20 +1,20 @@
 {
-  "name": "@tiptap/extension-drag-handle-vue-2",
-  "description": "drag handle extension for tiptap with vue 2",
+  "name": "@editorx/extension-drag-handle-vue-2",
+  "description": "drag handle extension for EditorX with vue 2",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-drag-handle-vue-2"
   },
   "type": "module",
@@ -36,15 +36,15 @@
     "dist"
   ],
   "peerDependencies": {
-    "@tiptap/extension-drag-handle": "workspace:^",
-    "@tiptap/pm": "workspace:^",
-    "@tiptap/vue-2": "workspace:^",
+    "@editorx/extension-drag-handle": "workspace:^",
+    "@editorx/pm": "workspace:^",
+    "@editorx/vue-2": "workspace:^",
     "vue": "^2.0.0"
   },
   "devDependencies": {
-    "@tiptap/extension-drag-handle": "workspace:^",
-    "@tiptap/pm": "workspace:^",
-    "@tiptap/vue-2": "workspace:^",
+    "@editorx/extension-drag-handle": "workspace:^",
+    "@editorx/pm": "workspace:^",
+    "@editorx/vue-2": "workspace:^",
     "vue": "^2.0.0",
     "vue-ts-types": "1.6.2"
   },

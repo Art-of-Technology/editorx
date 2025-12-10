@@ -1,4 +1,4 @@
-import { createAtomBlockMarkdownSpec, mergeAttributes, Node, nodePasteRule } from '@tiptap/core'
+import { createAtomBlockMarkdownSpec, mergeAttributes, Node, nodePasteRule } from '@editorx/core'
 
 import { getEmbedUrlFromYoutubeUrl, isValidYoutubeUrl, YOUTUBE_REGEX_GLOBAL } from './utils.js'
 
@@ -125,7 +125,7 @@ export interface YoutubeOptions {
   /**
    * The origin of the youtube video.
    * @default ''
-   * @example 'https://tiptap.dev'
+   * @example 'https://editorx.dev'
    */
   origin: string
 
@@ -163,7 +163,7 @@ export interface YoutubeOptions {
  */
 type SetYoutubeVideoOptions = { src: string; width?: number; height?: number; start?: number }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     youtube: {
       /**
@@ -178,7 +178,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension adds support for youtube videos.
- * @see https://www.tiptap.dev/api/nodes/youtube
+ * @see https://editorx.dev/api/nodes/youtube
  */
 export const Youtube = Node.create<YoutubeOptions>({
   name: 'youtube',

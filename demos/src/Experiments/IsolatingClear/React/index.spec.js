@@ -4,16 +4,16 @@ context('/src/Experiments/IsolatingClear/React/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.commands.setContent('<h1>Example Text</h1>')
-      cy.get('.tiptap').type('{selectall}')
+      cy.get('.editorx').type('{selectall}')
     })
   })
 
   it('should apply the paragraph style when the keyboard shortcut is pressed', () => {
-    cy.get('.tiptap h1').should('exist')
+    cy.get('.editorx h1').should('exist')
 
-    cy.get('.tiptap')
+    cy.get('.editorx')
       .trigger('keydown', { modKey: true, altKey: true, key: '0' })
       .find('p')
       .should('contain', 'Example Text')

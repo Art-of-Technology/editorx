@@ -1,8 +1,8 @@
-import type { ParentConfig } from '@tiptap/core'
-import { callOrReturn, Extension, getExtensionField } from '@tiptap/core'
-import { gapCursor } from '@tiptap/pm/gapcursor'
+import type { ParentConfig } from '@editorx/core'
+import { callOrReturn, Extension, getExtensionField } from '@editorx/core'
+import { gapCursor } from '@editorx/pm/gapcursor'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface NodeConfig<Options, Storage> {
     /**
      * A function to determine whether the gap cursor is allowed at the current position. Must return `true` or `false`.
@@ -24,7 +24,7 @@ declare module '@tiptap/core' {
  * This extension allows you to add a gap cursor to your editor.
  * A gap cursor is a cursor that appears when you click on a place
  * where no content is present, for example inbetween nodes.
- * @see https://tiptap.dev/api/extensions/gapcursor
+ * @see https://editorx.dev/api/extensions/gapcursor
  */
 export const Gapcursor = Extension.create({
   name: 'gapCursor',

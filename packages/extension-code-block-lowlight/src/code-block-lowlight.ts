@@ -1,5 +1,5 @@
-import type { CodeBlockOptions } from '@tiptap/extension-code-block'
-import CodeBlock from '@tiptap/extension-code-block'
+import type { CodeBlockOptions } from '@editorx/extension-code-block'
+import CodeBlock from '@editorx/extension-code-block'
 
 import { LowlightPlugin } from './lowlight-plugin.js'
 
@@ -12,7 +12,7 @@ export interface CodeBlockLowlightOptions extends CodeBlockOptions {
 
 /**
  * This extension allows you to highlight code blocks with lowlight.
- * @see https://tiptap.dev/api/nodes/code-block-lowlight
+ * @see https://editorx.dev/api/nodes/code-block-lowlight
  */
 export const CodeBlockLowlight = CodeBlock.extend<CodeBlockLowlightOptions>({
   addOptions() {

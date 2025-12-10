@@ -1,4 +1,4 @@
-import { Plugin, PluginKey } from '@tiptap/pm/state'
+import { Plugin, PluginKey } from '@editorx/pm/state'
 
 import { Extension } from '../Extension.js'
 
@@ -8,7 +8,7 @@ export const Drop = Extension.create({
   addProseMirrorPlugins() {
     return [
       new Plugin({
-        key: new PluginKey('tiptapDrop'),
+        key: new PluginKey('editorxDrop'),
 
         props: {
           handleDrop: (_, e, slice, moved) => {

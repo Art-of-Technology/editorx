@@ -4,20 +4,20 @@ context('/src/Examples/InteractivityComponentProvideInject/Vue/', () => {
   })
 
   it('should have a working tiptap instance', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       // eslint-disable-next-line
       expect(editor).to.not.be.null
     })
   })
 
   it('should render a custom node', () => {
-    cy.get('.tiptap .vue-component').should('have.length', 1)
+    cy.get('.editorx .vue-component').should('have.length', 1)
   })
 
   it('should have global and all injected values', () => {
     const expectedTexts = ['globalValue', 'appValue', 'indexValue', 'editorValue']
 
-    cy.get('.tiptap .vue-component p').each((p, index) => {
+    cy.get('.editorx .vue-component p').each((p, index) => {
       cy.wrap(p).should('have.text', expectedTexts[index])
     })
   })

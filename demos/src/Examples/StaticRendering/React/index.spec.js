@@ -4,7 +4,7 @@ context('/src/Examples/StaticRendering/React/', () => {
   })
 
   it('should have a working tiptap instance', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       // eslint-disable-next-line
       expect(editor).to.not.be.null
     })

@@ -4,13 +4,13 @@ context('/src/GuideContent/ExportJSON/Vue/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.commands.setContent('<p>Example Text</p>')
     })
   })
 
   it('should return json', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       const json = editor.getJSON()
 
       expect(json).to.deep.equal({

@@ -1,7 +1,7 @@
-import { createNodeFromContent, getSchemaByResolvedExtensions } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
+import { createNodeFromContent, getSchemaByResolvedExtensions } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
 import { describe, expect, it } from 'vitest'
 
 describe('createNodeFromContent', () => {
@@ -218,7 +218,7 @@ describe('createNodeFromContent', () => {
       createNodeFromContent(content, getSchemaByResolvedExtensions([Document, Paragraph, Text]), {
         errorOnInvalidContent: true,
       })
-    }).toThrow('[tiptap error]: Invalid HTML content')
+    }).toThrow('[editorx error]: Invalid HTML content')
   })
 
   it('if `errorOnInvalidContent` is true, will throw an error when a schema does not have matching node types for JSON content', () => {
@@ -236,7 +236,7 @@ describe('createNodeFromContent', () => {
       createNodeFromContent(content, getSchemaByResolvedExtensions([Document, Paragraph, Text]), {
         errorOnInvalidContent: true,
       })
-    }).toThrow('[tiptap error]: Invalid JSON content')
+    }).toThrow('[editorx error]: Invalid JSON content')
   })
 
   it('if `errorOnInvalidContent` is true, will throw an error when a schema does not have matching mark types for JSON content', () => {
@@ -259,7 +259,7 @@ describe('createNodeFromContent', () => {
       createNodeFromContent(content, getSchemaByResolvedExtensions([Document, Paragraph, Text]), {
         errorOnInvalidContent: true,
       })
-    }).toThrow('[tiptap error]: Invalid JSON content')
+    }).toThrow('[editorx error]: Invalid JSON content')
   })
 
   it('if `errorOnInvalidContent` is true, will throw an error, when the JSON content does not follow the nesting rules of the schema', () => {
@@ -282,6 +282,6 @@ describe('createNodeFromContent', () => {
       createNodeFromContent(content, getSchemaByResolvedExtensions([Document, Paragraph, Text]), {
         errorOnInvalidContent: true,
       })
-    }).toThrow('[tiptap error]: Invalid JSON content')
+    }).toThrow('[editorx error]: Invalid JSON content')
   })
 })

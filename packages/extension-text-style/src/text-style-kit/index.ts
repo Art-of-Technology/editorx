@@ -1,4 +1,4 @@
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 import type { BackgroundColorOptions } from '../background-color/index.js'
 import { BackgroundColor } from '../background-color/index.js'
@@ -49,7 +49,7 @@ export interface TextStyleKitOptions {
 /**
  * The table kit is a collection of table editor extensions.
  *
- * It’s a good starting point for building your own table in Tiptap.
+ * It’s a good starting point for building your own table in EditorX.
  */
 export const TextStyleKit = Extension.create<TextStyleKitOptions>({
   name: 'textStyleKit',

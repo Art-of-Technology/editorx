@@ -1,5 +1,5 @@
-import type { MarkSpec, NodeSpec, TagParseRule } from '@tiptap/pm/model'
-import { Schema } from '@tiptap/pm/model'
+import type { MarkSpec, NodeSpec, TagParseRule } from '@editorx/pm/model'
+import { Schema } from '@editorx/pm/model'
 
 import type { Editor, MarkConfig, NodeConfig } from '../index.js'
 import type { AnyConfig, Extensions } from '../types.js'
@@ -49,7 +49,7 @@ function buildAttributeSpec(
 
 /**
  * Creates a new Prosemirror schema based on the given extensions.
- * @param extensions An array of Tiptap extensions
+ * @param extensions An array of EditorX extensions
  * @param editor The editor instance
  * @returns A Prosemirror schema
  */

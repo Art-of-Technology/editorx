@@ -5,8 +5,8 @@
 </template>
 
 <script>
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 import DragHandle from './DragHandle.js'
 
@@ -68,7 +68,7 @@ export default {
 </style>
 
 <style lang="scss">
-.tiptap {
+.editorx {
   padding: 0 1rem;
 
   > * + * {

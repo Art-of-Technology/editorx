@@ -9,7 +9,7 @@
 </template>
 
 <script>
-import { nodeViewProps, NodeViewWrapper } from '@tiptap/vue-3'
+import { nodeViewProps, NodeViewWrapper } from '@editorx/vue-3'
 
 export default {
   components: {
@@ -29,7 +29,7 @@ export default {
 </script>
 
 <style lang="scss">
-.tiptap {
+.editorx {
   /* Vue component */
   .vue-component {
     background-color: var(--purple-light);

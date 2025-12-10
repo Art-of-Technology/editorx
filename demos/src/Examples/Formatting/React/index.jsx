@@ -1,9 +1,9 @@
 import './styles.scss'
 
-import Highlight from '@tiptap/extension-highlight'
-import TextAlign from '@tiptap/extension-text-align'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import Highlight from '@editorx/extension-highlight'
+import TextAlign from '@editorx/extension-text-align'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 const MenuBar = ({ editor }) => {

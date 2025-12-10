@@ -1,4 +1,4 @@
-import type { JSONContent, MarkdownLexerConfiguration, MarkdownParseHelpers, MarkdownToken } from '@tiptap/core'
+import type { JSONContent, MarkdownLexerConfiguration, MarkdownParseHelpers, MarkdownToken } from '@editorx/core'
 
 /**
  * Matches an ordered list item line with optional leading whitespace.
@@ -183,7 +183,7 @@ export function buildNestedStructure(
 }
 
 /**
- * Parses markdown list item tokens into Tiptap JSONContent structure,
+ * Parses markdown list item tokens into EditorX JSONContent structure,
  * ensuring text content is properly wrapped in paragraph nodes.
  *
  * @param items - Array of markdown tokens representing list items

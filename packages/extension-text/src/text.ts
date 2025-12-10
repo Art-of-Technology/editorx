@@ -1,8 +1,8 @@
-import { Node } from '@tiptap/core'
+import { Node } from '@editorx/core'
 
 /**
  * This extension allows you to create text nodes.
- * @see https://www.tiptap.dev/api/nodes/text
+ * @see https://editorx.dev/api/nodes/text
  */
 export const Text = Node.create({
   name: 'text',

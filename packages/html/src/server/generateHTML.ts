@@ -1,5 +1,5 @@
-import { type Extensions, type JSONContent, getSchema } from '@tiptap/core'
-import { Node } from '@tiptap/pm/model'
+import { type Extensions, type JSONContent, getSchema } from '@editorx/core'
+import { Node } from '@editorx/pm/model'
 
 import { getHTMLFromFragment } from './getHTMLFromFragment.js'
 
@@ -8,7 +8,7 @@ import { getHTMLFromFragment } from './getHTMLFromFragment.js'
  *
  * @remarks **Important**: This function requires `happy-dom` to be installed in your project.
  * @param doc - The ProseMirror JSON content object.
- * @param extensions - The Tiptap extensions used to build the schema.
+ * @param extensions - The EditorX extensions used to build the schema.
  * @returns The generated HTML string.
  * @example
  * ```js
@@ -19,7 +19,7 @@ import { getHTMLFromFragment } from './getHTMLFromFragment.js'
 export function generateHTML(doc: JSONContent, extensions: Extensions): string {
   if (typeof window !== 'undefined') {
     throw new Error(
-      'generateHTML can only be used in a Node environment\nIf you want to use this in a browser environment, use the `@tiptap/html` import instead.',
+      'generateHTML can only be used in a Node environment\nIf you want to use this in a browser environment, use the `@editorx/html` import instead.',
     )
   }
 

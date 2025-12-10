@@ -2,12 +2,12 @@
  * @vitest-environment happy-dom
  */
 
-import { Document } from '@tiptap/extension-document'
-import { Heading } from '@tiptap/extension-heading'
-import { Italic } from '@tiptap/extension-italic'
-import { Paragraph } from '@tiptap/extension-paragraph'
-import { Text } from '@tiptap/extension-text'
-import { MarkdownManager } from '@tiptap/markdown'
+import { Document } from '@editorx/extension-document'
+import { Heading } from '@editorx/extension-heading'
+import { Italic } from '@editorx/extension-italic'
+import { Paragraph } from '@editorx/extension-paragraph'
+import { Text } from '@editorx/extension-text'
+import { MarkdownManager } from '@editorx/markdown'
 import { beforeEach, describe, expect, it } from 'vitest'
 
 describe('MarkdownManager Mixed Markdown + HTML', () => {

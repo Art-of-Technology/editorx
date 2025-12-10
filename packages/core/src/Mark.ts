@@ -1,4 +1,4 @@
-import type { DOMOutputSpec, Mark as ProseMirrorMark, MarkSpec, MarkType } from '@tiptap/pm/model'
+import type { DOMOutputSpec, Mark as ProseMirrorMark, MarkSpec, MarkType } from '@editorx/pm/model'
 
 import type { Editor } from './Editor.js'
 import type { ExtendableConfig } from './Extendable.js'
@@ -141,7 +141,7 @@ export interface MarkConfig<Options = any, Storage = any>
 
 /**
  * The Mark class is used to create custom mark extensions.
- * @see https://tiptap.dev/api/extensions#create-a-new-extension
+ * @see https://editorx.dev/api/extensions#create-a-new-extension
  */
 export class Mark<Options = any, Storage = any> extends Extendable<Options, Storage, MarkConfig<Options, Storage>> {
   type = 'mark'

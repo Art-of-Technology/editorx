@@ -1,7 +1,7 @@
-import { Editor } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
+import { Editor } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
 import { describe, expect, it } from 'vitest'
 
 describe('unmounted', () => {
@@ -54,10 +54,10 @@ describe('unmounted', () => {
     let called = false
     editor.on('mount', () => {
       called = true
-      expect(document.head.querySelectorAll('style[data-tiptap-style]')).toHaveLength(1)
+      expect(document.head.querySelectorAll('style[data-editorx-style]')).toHaveLength(1)
     })
 
-    expect(document.head.querySelectorAll('style[data-tiptap-style]')).toHaveLength(0)
+    expect(document.head.querySelectorAll('style[data-editorx-style]')).toHaveLength(0)
     editor.mount(document.createElement('div'))
     await new Promise(resolve => {
       setTimeout(resolve, 0)
@@ -107,12 +107,12 @@ describe('unmounted', () => {
 
     let called = false
     editorA.on('unmount', () => {
-      expect(document.head.querySelectorAll('style[data-tiptap-style]')).toHaveLength(1)
+      expect(document.head.querySelectorAll('style[data-editorx-style]')).toHaveLength(1)
       editorB.unmount()
     })
     editorB.on('unmount', () => {
       called = true
-      expect(document.head.querySelectorAll('style[data-tiptap-style]')).toHaveLength(0)
+      expect(document.head.querySelectorAll('style[data-editorx-style]')).toHaveLength(0)
     })
 
     editorA.unmount()

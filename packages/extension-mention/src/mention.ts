@@ -1,9 +1,9 @@
-import type { Editor } from '@tiptap/core'
-import { createInlineMarkdownSpec, mergeAttributes, Node } from '@tiptap/core'
-import type { DOMOutputSpec } from '@tiptap/pm/model'
-import { Node as ProseMirrorNode } from '@tiptap/pm/model'
-import type { SuggestionOptions } from '@tiptap/suggestion'
-import { Suggestion } from '@tiptap/suggestion'
+import type { Editor } from '@editorx/core'
+import { createInlineMarkdownSpec, mergeAttributes, Node } from '@editorx/core'
+import type { DOMOutputSpec } from '@editorx/pm/model'
+import { Node as ProseMirrorNode } from '@editorx/pm/model'
+import type { SuggestionOptions } from '@editorx/suggestion'
+import { Suggestion } from '@editorx/suggestion'
 
 import { getSuggestionOptions } from './utils/get-default-suggestion-attributes.js'
 
@@ -148,7 +148,7 @@ function getSuggestionFromChar(options: GetSuggestionsOptions, char: string) {
 
 /**
  * This extension allows you to insert mentions into the editor.
- * @see https://www.tiptap.dev/api/extensions/mention
+ * @see https://www.editorx.dev/api/extensions/mention
  */
 export const Mention = Node.create<MentionOptions>({
   name: 'mention',

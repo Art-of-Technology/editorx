@@ -1,4 +1,4 @@
-import { mergeAttributes, Node, wrappingInputRule } from '@tiptap/core'
+import { mergeAttributes, Node, wrappingInputRule } from '@editorx/core'
 
 const ListItemName = 'listItem'
 const TextStyleName = 'textStyle'
@@ -33,7 +33,7 @@ export interface BulletListOptions {
   keepAttributes: boolean
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     bulletList: {
       /**
@@ -52,8 +52,8 @@ export const bulletListInputRegex = /^\s*([-+*])\s$/
 /**
  * This extension allows you to create bullet lists.
  * This requires the ListItem extension
- * @see https://tiptap.dev/api/nodes/bullet-list
- * @see https://tiptap.dev/api/nodes/list-item.
+ * @see https://editorx.dev/api/nodes/bullet-list
+ * @see https://editorx.dev/api/nodes/list-item.
  */
 export const BulletList = Node.create<BulletListOptions>({
   name: 'bulletList',

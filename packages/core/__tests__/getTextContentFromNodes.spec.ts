@@ -1,9 +1,9 @@
-import { getSchemaByResolvedExtensions, getTextContentFromNodes } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import Mention from '@tiptap/extension-mention'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { Node } from '@tiptap/pm/model'
+import { getSchemaByResolvedExtensions, getTextContentFromNodes } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import Mention from '@editorx/extension-mention'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { Node } from '@editorx/pm/model'
 import { describe, expect, it } from 'vitest'
 
 describe(getTextContentFromNodes.name, () => {

@@ -1,6 +1,6 @@
-import { Extension, isNodeSelection } from '@tiptap/core'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import { Decoration, DecorationSet } from '@tiptap/pm/view'
+import { Extension, isNodeSelection } from '@editorx/core'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import { Decoration, DecorationSet } from '@editorx/pm/view'
 
 export type SelectionOptions = {
   /**
@@ -13,7 +13,7 @@ export type SelectionOptions = {
 
 /**
  * This extension allows you to add a class to the selected text.
- * @see https://www.tiptap.dev/api/extensions/selection
+ * @see https://editorx.dev/api/extensions/selection
  */
 export const Selection = Extension.create<SelectionOptions>({
   name: 'selection',

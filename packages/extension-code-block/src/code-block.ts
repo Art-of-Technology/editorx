@@ -1,5 +1,5 @@
-import { mergeAttributes, Node, textblockTypeInputRule } from '@tiptap/core'
-import { Plugin, PluginKey, Selection, TextSelection } from '@tiptap/pm/state'
+import { mergeAttributes, Node, textblockTypeInputRule } from '@editorx/core'
+import { Plugin, PluginKey, Selection, TextSelection } from '@editorx/pm/state'
 
 const DEFAULT_TAB_SIZE = 4
 
@@ -43,7 +43,7 @@ export interface CodeBlockOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     codeBlock: {
       /**
@@ -74,7 +74,7 @@ export const tildeInputRegex = /^~~~([a-z]+)?[\s\n]$/
 
 /**
  * This extension allows you to create code blocks.
- * @see https://tiptap.dev/api/nodes/code-block
+ * @see https://editorx.dev/api/nodes/code-block
  */
 export const CodeBlock = Node.create<CodeBlockOptions>({
   name: 'codeBlock',

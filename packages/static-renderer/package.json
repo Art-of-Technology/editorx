@@ -1,17 +1,17 @@
 {
-  "name": "@tiptap/static-renderer",
-  "description": "statically render Tiptap JSON",
+  "name": "@editorx/static-renderer",
+  "description": "statically render EditorX JSON",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap static renderer",
-    "tiptap react renderer"
+    "editorx",
+    "editorx static renderer",
+    "editorx react renderer"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -72,22 +72,22 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "peerDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
     "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/static-renderer"
   },
   "scripts": {

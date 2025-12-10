@@ -1,13 +1,13 @@
-import Image from '@tiptap/extension-image'
-import { TableKit } from '@tiptap/extension-table'
-import { Markdown } from '@tiptap/markdown'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import Image from '@editorx/extension-image'
+import { TableKit } from '@editorx/extension-table'
+import { Markdown } from '@editorx/markdown'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 const markdown = `# Markdown parsing demo
 
-This document demonstrates which Markdown constructs are parsed and preserved when using the @tiptap/markdown extension together with the editor's registered extensions.
+This document demonstrates which Markdown constructs are parsed and preserved when using the @editorx/markdown extension together with the editor's registered extensions.
 
 ## Headings
 
@@ -60,7 +60,7 @@ export default () => {
   const editor = useEditor({
     extensions: [Markdown, StarterKit, Image, TableKit],
     content: `
-      <p>In this demo you can parse Markdown content into Tiptap on the client-side via <code>@tiptap/markdown</code>.</p>
+      <p>In this demo you can parse Markdown content into Tiptap on the client-side via <code>@editorx/markdown</code>.</p>
       <p>Click the button above or use your own markdown file to test it out.</p>
     `,
   })

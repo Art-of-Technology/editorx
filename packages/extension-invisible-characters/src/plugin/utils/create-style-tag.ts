@@ -1,10 +1,10 @@
 export const createStyleTag = (style: string, nonce?: string): HTMLStyleElement => {
-  const tiptapStyleTag = <HTMLStyleElement>(
-    document.querySelector('style[data-tiptap-extension-invisible-characters-style]')
+  const editorxStyleTag = <HTMLStyleElement>(
+    document.querySelector('style[data-editorx-extension-invisible-characters-style]')
   )
 
-  if (tiptapStyleTag !== null) {
-    return tiptapStyleTag
+  if (editorxStyleTag !== null) {
+    return editorxStyleTag
   }
 
   const styleNode = document.createElement('style')
@@ -13,7 +13,7 @@ export const createStyleTag = (style: string, nonce?: string): HTMLStyleElement 
     styleNode.setAttribute('nonce', nonce)
   }
 
-  styleNode.setAttribute('data-tiptap-extension-invisible-characters-style', '')
+  styleNode.setAttribute('data-editorx-extension-invisible-characters-style', '')
   styleNode.innerHTML = style
   document.getElementsByTagName('head')[0].appendChild(styleNode)
 

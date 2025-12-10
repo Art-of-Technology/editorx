@@ -1,4 +1,4 @@
-import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@tiptap/core'
+import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@editorx/core'
 
 export interface CodeOptions {
   /**
@@ -9,7 +9,7 @@ export interface CodeOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     code: {
       /**
@@ -46,7 +46,7 @@ export const pasteRegex = /(^|[^`])`([^`]+)`(?!`)/g
 
 /**
  * This extension allows you to mark text as inline code.
- * @see https://tiptap.dev/api/marks/code
+ * @see https://editorx.dev/api/marks/code
  */
 export const Code = Mark.create<CodeOptions>({
   name: 'code',

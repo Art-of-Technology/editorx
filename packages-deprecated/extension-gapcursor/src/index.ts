@@ -1,5 +1,5 @@
-import { Gapcursor } from '@tiptap/extensions'
+import { Gapcursor } from '@editorx/extensions'
 
-export { Gapcursor } from '@tiptap/extensions'
+export { Gapcursor } from '@editorx/extensions'
 
 export default Gapcursor

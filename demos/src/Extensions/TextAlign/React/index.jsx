@@ -1,11 +1,11 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Heading from '@tiptap/extension-heading'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import TextAlign from '@tiptap/extension-text-align'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Heading from '@editorx/extension-heading'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import TextAlign from '@editorx/extension-text-align'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 export default () => {

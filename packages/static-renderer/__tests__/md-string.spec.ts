@@ -1,6 +1,6 @@
-import { TableKit } from '@tiptap/extension-table'
-import StarterKit from '@tiptap/starter-kit'
-import { renderToMarkdown } from '@tiptap/static-renderer/pm/markdown'
+import { TableKit } from '@editorx/extension-table'
+import StarterKit from '@editorx/starter-kit'
+import { renderToMarkdown } from '@editorx/static-renderer/pm/markdown'
 import { describe, expect, it } from 'vitest'
 
 describe('static render json to string (no prosemirror)', () => {

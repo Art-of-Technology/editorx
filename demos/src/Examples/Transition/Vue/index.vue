@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import StarterKit from '@tiptap/starter-kit'
-import { EditorContent, useEditor } from '@tiptap/vue-3'
+import StarterKit from '@editorx/starter-kit'
+import { EditorContent, useEditor } from '@editorx/vue-3'
 import { ref } from 'vue'
 
 import VueComponent from './Extension.js'
@@ -45,7 +45,7 @@ const editor = useEditor({
     </button>
 
     <transition name="fade">
-      <div v-if="showDirectEditor" class="tiptap-wrapper">
+      <div v-if="showDirectEditor" class="editorx-wrapper">
         <EditorContent :editor="editor" />
       </div>
     </transition>
@@ -65,7 +65,7 @@ const editor = useEditor({
     </button>
 
     <transition name="fade">
-      <div v-if="showNestedEditor" class="tiptap-wrapper">
+      <div v-if="showNestedEditor" class="editorx-wrapper">
         <ParentComponent />
       </div>
     </transition>

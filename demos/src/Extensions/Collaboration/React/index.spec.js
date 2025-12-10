@@ -4,14 +4,14 @@ context('/src/Extensions/Collaboration/React/', () => {
   })
 
   it('should have a working tiptap instance', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       // eslint-disable-next-line
       expect(editor).to.not.be.null
     })
   })
 
   it('should have a ydoc', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       /**
        * @type {import('yjs').Doc}
        */

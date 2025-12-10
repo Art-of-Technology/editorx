@@ -10,12 +10,12 @@ import {
   shift,
   size,
 } from '@floating-ui/dom'
-import type { Editor } from '@tiptap/core'
-import { getText, getTextSerializersFromSchema, posToDOMRect } from '@tiptap/core'
-import type { Node as ProsemirrorNode } from '@tiptap/pm/model'
-import type { EditorState } from '@tiptap/pm/state'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import type { EditorView } from '@tiptap/pm/view'
+import type { Editor } from '@editorx/core'
+import { getText, getTextSerializersFromSchema, posToDOMRect } from '@editorx/core'
+import type { Node as ProsemirrorNode } from '@editorx/pm/model'
+import type { EditorState } from '@editorx/pm/state'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import type { EditorView } from '@editorx/pm/view'
 
 export interface FloatingMenuPluginProps {
   /**

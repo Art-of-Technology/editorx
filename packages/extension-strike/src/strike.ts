@@ -1,4 +1,4 @@
-import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@tiptap/core'
+import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@editorx/core'
 
 export interface StrikeOptions {
   /**
@@ -9,7 +9,7 @@ export interface StrikeOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     strike: {
       /**
@@ -43,7 +43,7 @@ export const pasteRegex = /(?:^|\s)(~~(?!\s+~~)((?:[^~]+))~~(?!\s+~~))/g
 
 /**
  * This extension allows you to create strike text.
- * @see https://www.tiptap.dev/api/marks/strike
+ * @see https://editorx.dev/api/marks/strike
  */
 export const Strike = Mark.create<StrikeOptions>({
   name: 'strike',

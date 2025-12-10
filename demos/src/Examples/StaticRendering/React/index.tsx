@@ -1,9 +1,9 @@
 import './styles.scss'
 
-import type { JSONContent } from '@tiptap/react'
-import { EditorProvider, useCurrentEditor, useEditorState } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
-import { renderToHTMLString, renderToMarkdown, renderToReactElement } from '@tiptap/static-renderer'
+import type { JSONContent } from '@editorx/react'
+import { EditorProvider, useCurrentEditor, useEditorState } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
+import { renderToHTMLString, renderToMarkdown, renderToReactElement } from '@editorx/static-renderer'
 import React, { useState } from 'react'
 
 const extensions = [StarterKit]
@@ -111,11 +111,11 @@ export default () => {
         </div>
       </div>
       {tab === 'react' && (
-        <div className="output-group tiptap">
+        <div className="output-group editorx">
           <h2>React Element</h2>
           <p>This example renders the JSON content directly into a React element without using an editor instance.</p>
           <p className="hint">Notice that every paragraph now has a button counter</p>
-          <div className="tiptap">
+          <div className="editorx">
             {currentJSON &&
               renderToReactElement({
                 content: currentJSON,
@@ -142,7 +142,7 @@ export default () => {
         </div>
       )}
       {tab === 'html' && (
-        <div className="output-group tiptap">
+        <div className="output-group editorx">
           <h2>HTML String</h2>
           <p>
             This example renders the JSON content into an HTML string without using an editor instance or document
@@ -160,14 +160,14 @@ export default () => {
         </div>
       )}
       {tab === 'html-element' && (
-        <div className="output-group tiptap">
+        <div className="output-group editorx">
           <h2>To HTML Element (via dangerouslySetInnerHTML)</h2>
           <p>
             This example renders the JSON content into an HTML string without using an editor instance or document
             parser, and places that result directly into the HTML using dangerouslySetInnerHTML.
           </p>
           <div
-            className="tiptap"
+            className="editorx"
             dangerouslySetInnerHTML={{
               __html: currentJSON
                 ? renderToHTMLString({
@@ -180,7 +180,7 @@ export default () => {
         </div>
       )}
       {tab === 'markdown' && (
-        <div className="output-group tiptap">
+        <div className="output-group editorx">
           <h2>Markdown</h2>
           <p>
             This example renders the JSON content into a markdown without using an editor instance, document parser or

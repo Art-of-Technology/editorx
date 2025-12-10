@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/react",
-  "description": "React components for tiptap",
+  "name": "@editorx/react",
+  "description": "React components for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap react components"
+    "editorx",
+    "editorx react components"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "exports": {
     ".": {
@@ -44,20 +44,20 @@
     "use-sync-external-store": "^1.4.0"
   },
   "devDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "optionalDependencies": {
-    "@tiptap/extension-bubble-menu": "workspace:^",
-    "@tiptap/extension-floating-menu": "workspace:^"
+    "@editorx/extension-bubble-menu": "workspace:^",
+    "@editorx/extension-floating-menu": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
     "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
     "@types/react": "^17.0.0 || ^18.0.0 || ^19.0.0",
@@ -65,7 +65,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/react"
   },
   "sideEffects": false,

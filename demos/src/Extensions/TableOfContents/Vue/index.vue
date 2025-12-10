@@ -17,9 +17,9 @@
 </template>
 
 <script>
-import { getHierarchicalIndexes, TableOfContents } from '@tiptap/extension-table-of-contents'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import { getHierarchicalIndexes, TableOfContents } from '@editorx/extension-table-of-contents'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 import { defineComponent } from 'vue'
 
 import { content as bookContent } from '../content.js'
@@ -61,7 +61,7 @@ export default defineComponent({
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

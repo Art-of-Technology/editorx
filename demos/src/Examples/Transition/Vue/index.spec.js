@@ -4,7 +4,7 @@ context('/src/Examples/Transition/Vue/', () => {
   })
 
   it('should have two buttons and no active tiptap instance', () => {
-    cy.get('.tiptap').should('not.exist')
+    cy.get('.editorx').should('not.exist')
 
     cy.get('#toggle-direct-editor').should('exist')
     cy.get('#toggle-nested-editor').should('exist')
@@ -14,20 +14,20 @@ context('/src/Examples/Transition/Vue/', () => {
     cy.get('#toggle-direct-editor').click()
     cy.get('#toggle-nested-editor').click()
 
-    cy.get('.tiptap').should('exist')
-    cy.get('.tiptap').should('be.visible')
+    cy.get('.editorx').should('exist')
+    cy.get('.editorx').should('be.visible')
   })
 
   it('clicking the buttons again should hide the editors', () => {
     cy.get('#toggle-direct-editor').click()
     cy.get('#toggle-nested-editor').click()
 
-    cy.get('.tiptap').should('exist')
-    cy.get('.tiptap').should('be.visible')
+    cy.get('.editorx').should('exist')
+    cy.get('.editorx').should('be.visible')
 
     cy.get('#toggle-direct-editor').click()
     cy.get('#toggle-nested-editor').click()
 
-    cy.get('.tiptap').should('not.exist')
+    cy.get('.editorx').should('not.exist')
   })
 })

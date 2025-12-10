@@ -1,5 +1,5 @@
-import type { Transaction } from '@tiptap/pm/state'
-import type { MapResult } from '@tiptap/pm/transform'
+import type { Transaction } from '@editorx/pm/state'
+import type { MapResult } from '@editorx/pm/transform'
 
 /**
  * A class that represents a mappable position in the editor. It can be extended
@@ -55,7 +55,7 @@ export function getUpdatedPosition(position: MappablePosition, transaction: Tran
 
 /**
  * Creates a MappablePosition from a position number. This is the default
- * implementation for Tiptap core. It can be overridden by other Tiptap
+ * implementation for EditorX core. It can be overridden by other EditorX
  * extensions.
  *
  * @param position The position (as a number) where the MappablePosition will be created.

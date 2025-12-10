@@ -1,6 +1,6 @@
-import { Extension } from '@tiptap/core'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import { Decoration, DecorationSet } from '@tiptap/pm/view'
+import { Extension } from '@editorx/core'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import { Decoration, DecorationSet } from '@editorx/pm/view'
 
 export interface FocusOptions {
   /**
@@ -25,7 +25,7 @@ export interface FocusOptions {
 
 /**
  * This extension allows you to add a class to the focused node.
- * @see https://www.tiptap.dev/api/extensions/focus
+ * @see https://editorx.dev/api/extensions/focus
  */
 export const Focus = Extension.create<FocusOptions>({
   name: 'focus',

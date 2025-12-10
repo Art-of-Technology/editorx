@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import { EditorContent, useEditor, useEditorState } from '@tiptap/react'
-import { BubbleMenu } from '@tiptap/react/menus'
-import StarterKit from '@tiptap/starter-kit'
+import { EditorContent, useEditor, useEditorState } from '@editorx/react'
+import { BubbleMenu } from '@editorx/react/menus'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 function EditorInstance({ shouldOptimizeRendering }) {

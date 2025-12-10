@@ -3,13 +3,13 @@
 </template>
 
 <script>
-import Collaboration from '@tiptap/extension-collaboration'
-import CollaborationCaret from '@tiptap/extension-collaboration-caret'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { Placeholder } from '@tiptap/extensions'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Collaboration from '@editorx/extension-collaboration'
+import CollaborationCaret from '@editorx/extension-collaboration-caret'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { Placeholder } from '@editorx/extensions'
+import { Editor, EditorContent } from '@editorx/vue-3'
 import { WebrtcProvider } from 'y-webrtc'
 import * as Y from 'yjs'
 
@@ -61,7 +61,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

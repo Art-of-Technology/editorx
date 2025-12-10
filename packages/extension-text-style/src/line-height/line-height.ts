@@ -1,6 +1,6 @@
 import '../text-style/index.js'
 
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 export type LineHeightOptions = {
   /**
@@ -11,7 +11,7 @@ export type LineHeightOptions = {
   types: string[]
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     lineHeight: {
       /**
@@ -30,7 +30,7 @@ declare module '@tiptap/core' {
 }
 
 // @ts-ignore because the module is not found during dts build
-declare module '@tiptap/extension-text-style' {
+declare module '@editorx/extension-text-style' {
   interface TextStyleAttributes {
     lineHeight?: string | null
   }
@@ -38,7 +38,7 @@ declare module '@tiptap/extension-text-style' {
 
 /**
  * This extension allows you to set the line-height for text.
- * @see https://www.tiptap.dev/api/extensions/line-height
+ * @see https://editorx.dev/api/extensions/line-height
  */
 export const LineHeight = Extension.create<LineHeightOptions>({
   name: 'lineHeight',

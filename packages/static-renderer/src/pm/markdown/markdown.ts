@@ -1,7 +1,7 @@
-import type { Extensions, JSONContent } from '@tiptap/core'
-import type { Mark, Node } from '@tiptap/pm/model'
+import type { Extensions, JSONContent } from '@editorx/core'
+import type { Mark, Node } from '@editorx/pm/model'
 
-import type { TiptapStaticRendererOptions } from '../../json/renderer.js'
+import type { EditorXStaticRendererOptions } from '../../json/renderer.js'
 import { renderToHTMLString, serializeChildrenToHTMLString } from '../html-string/html-string.js'
 
 /**
@@ -15,7 +15,7 @@ export function renderToMarkdown({
 }: {
   content: Node | JSONContent
   extensions: Extensions
-  options?: Partial<TiptapStaticRendererOptions<string, Mark, Node>>
+  options?: Partial<EditorXStaticRendererOptions<string, Mark, Node>>
 }) {
   return renderToHTMLString({
     content,

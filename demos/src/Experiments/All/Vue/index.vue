@@ -99,31 +99,31 @@
 </template>
 
 <script>
-import Blockquote from '@tiptap/extension-blockquote'
-import Bold from '@tiptap/extension-bold'
-import Code from '@tiptap/extension-code'
-import CodeBlockLowlight from '@tiptap/extension-code-block-lowlight'
-import Document from '@tiptap/extension-document'
-import HardBreak from '@tiptap/extension-hard-break'
-import Heading from '@tiptap/extension-heading'
-import Highlight from '@tiptap/extension-highlight'
-import HorizontalRule from '@tiptap/extension-horizontal-rule'
-import Image from '@tiptap/extension-image'
-import Italic from '@tiptap/extension-italic'
-import Link from '@tiptap/extension-link'
-import { BulletList, ListItem, OrderedList, TaskItem, TaskList } from '@tiptap/extension-list'
-import Mention from '@tiptap/extension-mention'
-import Paragraph from '@tiptap/extension-paragraph'
-import Strike from '@tiptap/extension-strike'
-import Subscript from '@tiptap/extension-subscript'
-import Superscript from '@tiptap/extension-superscript'
-import { TableKit } from '@tiptap/extension-table'
-import Text from '@tiptap/extension-text'
-import TextAlign from '@tiptap/extension-text-align'
-import { Color, TextStyle } from '@tiptap/extension-text-style'
-import Underline from '@tiptap/extension-underline'
-import { Dropcursor, Gapcursor, Placeholder, UndoRedo } from '@tiptap/extensions'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Blockquote from '@editorx/extension-blockquote'
+import Bold from '@editorx/extension-bold'
+import Code from '@editorx/extension-code'
+import CodeBlockLowlight from '@editorx/extension-code-block-lowlight'
+import Document from '@editorx/extension-document'
+import HardBreak from '@editorx/extension-hard-break'
+import Heading from '@editorx/extension-heading'
+import Highlight from '@editorx/extension-highlight'
+import HorizontalRule from '@editorx/extension-horizontal-rule'
+import Image from '@editorx/extension-image'
+import Italic from '@editorx/extension-italic'
+import Link from '@editorx/extension-link'
+import { BulletList, ListItem, OrderedList, TaskItem, TaskList } from '@editorx/extension-list'
+import Mention from '@editorx/extension-mention'
+import Paragraph from '@editorx/extension-paragraph'
+import Strike from '@editorx/extension-strike'
+import Subscript from '@editorx/extension-subscript'
+import Superscript from '@editorx/extension-superscript'
+import { TableKit } from '@editorx/extension-table'
+import Text from '@editorx/extension-text'
+import TextAlign from '@editorx/extension-text-align'
+import { Color, TextStyle } from '@editorx/extension-text-style'
+import Underline from '@editorx/extension-underline'
+import { Dropcursor, Gapcursor, Placeholder, UndoRedo } from '@editorx/extensions'
+import { Editor, EditorContent } from '@editorx/vue-3'
 import { all, createLowlight } from 'lowlight'
 
 const lowlight = createLowlight(all)
@@ -281,7 +281,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

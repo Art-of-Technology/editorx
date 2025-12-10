@@ -1,20 +1,20 @@
 {
-  "name": "@tiptap/extension-drag-handle",
-  "description": "drag handle extension for tiptap",
+  "name": "@editorx/extension-drag-handle",
+  "description": "drag handle extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev/docs/editor/extensions/functionality/drag-handle",
+  "homepage": "https://editorx.dev/docs/editor/extensions/functionality/drag-handle",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-drag-handle"
   },
   "type": "module",
@@ -36,10 +36,10 @@
     "dist"
   ],
   "peerDependencies": {
-    "@tiptap/extension-node-range": "workspace:^",
-    "@tiptap/core": "workspace:^",
-    "@tiptap/extension-collaboration": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/extension-node-range": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/extension-collaboration": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "@tiptap/y-tiptap": "^3.0.0"
   },
   "dependencies": {
@@ -47,10 +47,10 @@
   },
   "devDependencies": {
     "@floating-ui/dom": "^1.6.13",
-    "@tiptap/extension-node-range": "workspace:^",
-    "@tiptap/core": "workspace:^",
-    "@tiptap/extension-collaboration": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/extension-node-range": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/extension-collaboration": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "@tiptap/y-tiptap": "^3.0.0"
   },
   "scripts": {

@@ -9,19 +9,19 @@ import type {
   MarkConfig,
   Node as NodeExtension,
   NodeConfig,
-} from '@tiptap/core'
+} from '@editorx/core'
 import {
   getAttributesFromExtensions,
   getExtensionField,
   getSchemaByResolvedExtensions,
   resolveExtensions,
   splitExtensions,
-} from '@tiptap/core'
-import type { DOMOutputSpec, Mark } from '@tiptap/pm/model'
-import { Node } from '@tiptap/pm/model'
+} from '@editorx/core'
+import type { DOMOutputSpec, Mark } from '@editorx/pm/model'
+import { Node } from '@editorx/pm/model'
 
 import { getHTMLAttributes } from '../helpers.js'
-import type { MarkProps, NodeProps, TiptapStaticRendererOptions } from '../json/renderer.js'
+import type { MarkProps, NodeProps, EditorXStaticRendererOptions } from '../json/renderer.js'
 
 export type DomOutputSpecToElement<T> = (content: DOMOutputSpec) => (children?: T | T[]) => T
 
@@ -35,7 +35,7 @@ export function mapNodeExtensionToReactNode<T>(
   domOutputSpecToElement: DomOutputSpecToElement<T>,
   extension: NodeExtension,
   extensionAttributes: ExtensionAttribute[],
-  options?: Partial<Pick<TiptapStaticRendererOptions<T, Mark, Node>, 'unhandledNode'>>,
+  options?: Partial<Pick<EditorXStaticRendererOptions<T, Mark, Node>, 'unhandledNode'>>,
 ): [string, (props: NodeProps<Node, T | T[]>) => T] {
   const context = {
     name: extension.name,
@@ -54,7 +54,7 @@ export function mapNodeExtensionToReactNode<T>(
       extension.name,
       () => {
         throw new Error(
-          `[tiptap error]: Node ${extension.name} cannot be rendered, it is missing a "renderToHTML" method, please implement it or override the corresponding "nodeMapping" method to have a custom rendering`,
+          `[editorx error]: Node ${extension.name} cannot be rendered, it is missing a "renderToHTML" method, please implement it or override the corresponding "nodeMapping" method to have a custom rendering`,
         )
       },
     ]
@@ -72,7 +72,7 @@ export function mapNodeExtensionToReactNode<T>(
         )(children)
       } catch (e) {
         throw new Error(
-          `[tiptap error]: Node ${
+          `[editorx error]: Node ${
             extension.name
           } cannot be rendered, it's "renderToHTML" method threw an error: ${(e as Error).message}`,
           { cause: e },
@@ -92,7 +92,7 @@ export function mapMarkExtensionToReactNode<T>(
   domOutputSpecToElement: DomOutputSpecToElement<T>,
   extension: MarkExtension,
   extensionAttributes: ExtensionAttribute[],
-  options?: Partial<Pick<TiptapStaticRendererOptions<T, Mark, Node>, 'unhandledMark'>>,
+  options?: Partial<Pick<EditorXStaticRendererOptions<T, Mark, Node>, 'unhandledMark'>>,
 ): [string, (props: MarkProps<Mark, T | T[]>) => T] {
   const context = {
     name: extension.name,
@@ -127,7 +127,7 @@ export function mapMarkExtensionToReactNode<T>(
         )(children)
       } catch (e) {
         throw new Error(
-          `[tiptap error]: Mark ${
+          `[editorx error]: Mark ${
             extension.name
           } cannot be rendered, it's "renderToHTML" method threw an error: ${(e as Error).message}`,
           { cause: e },
@@ -155,7 +155,7 @@ export function renderToElement<T>({
   extensions,
   options,
 }: {
-  renderer: (options: TiptapStaticRendererOptions<T, Mark, Node>) => (ctx: { content: Node }) => T
+  renderer: (options: EditorXStaticRendererOptions<T, Mark, Node>) => (ctx: { content: Node }) => T
   domOutputSpecToElement: DomOutputSpecToElement<T>
   mapDefinedTypes: {
     doc: (props: NodeProps<Node, T | T[]>) => T
@@ -163,7 +163,7 @@ export function renderToElement<T>({
   }
   content: Node | JSONContent
   extensions: Extensions
-  options?: Partial<TiptapStaticRendererOptions<T, Mark, Node>>
+  options?: Partial<EditorXStaticRendererOptions<T, Mark, Node>>
 }): T {
   // get all extensions in order & split them into nodes and marks
   extensions = resolveExtensions(extensions)

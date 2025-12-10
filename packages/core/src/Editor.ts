@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-empty-object-type */
-import type { MarkType, Node as ProseMirrorNode, NodeType, Schema } from '@tiptap/pm/model'
-import type { Plugin, PluginKey, Transaction } from '@tiptap/pm/state'
-import { EditorState } from '@tiptap/pm/state'
-import { EditorView } from '@tiptap/pm/view'
+import type { MarkType, Node as ProseMirrorNode, NodeType, Schema } from '@editorx/pm/model'
+import type { Plugin, PluginKey, Transaction } from '@editorx/pm/state'
+import { EditorState } from '@editorx/pm/state'
+import { EditorView } from '@editorx/pm/view'
 
 import { CommandManager } from './CommandManager.js'
 import { EventEmitter } from './EventEmitter.js'
@@ -49,7 +49,7 @@ import { isFunction } from './utilities/isFunction.js'
 export * as extensions from './extensions/index.js'
 
 // @ts-ignore
-export interface TiptapEditorHTMLElement extends HTMLElement {
+export interface EditorXHTMLElement extends HTMLElement {
   editor?: Editor
 }
 
@@ -60,7 +60,7 @@ export class Editor extends EventEmitter<EditorEvents> {
 
   private css: HTMLStyleElement | null = null
 
-  private className = 'tiptap'
+  private className = 'editorx'
 
   public schema!: Schema
 
@@ -160,7 +160,7 @@ export class Editor extends EventEmitter<EditorEvents> {
   public mount(el: NonNullable<EditorOptions['element']> & {}) {
     if (typeof document === 'undefined') {
       throw new Error(
-        `[tiptap error]: The editor cannot be mounted because there is no 'document' defined in this environment.`,
+        `[editorx error]: The editor cannot be mounted because there is no 'document' defined in this environment.`,
       )
     }
     this.createView(el)
@@ -190,7 +190,7 @@ export class Editor extends EventEmitter<EditorEvents> {
     if (this.editorView) {
       // Cleanup our reference to prevent circular references which caused memory leaks
       // @ts-ignore
-      const dom = this.editorView.dom as TiptapEditorHTMLElement
+      const dom = this.editorView.dom as EditorXHTMLElement
 
       if (dom?.editor) {
         delete dom.editor
@@ -339,7 +339,7 @@ export class Editor extends EventEmitter<EditorEvents> {
 
           // We throw an error here, because we know the view is not available
           throw new Error(
-            `[tiptap error]: The editor view is not available. Cannot access view['${key as string}']. The editor may not be mounted yet.`,
+            `[editorx error]: The editor view is not available. Cannot access view['${key as string}']. The editor may not be mounted yet.`,
           )
         },
       },
@@ -482,7 +482,7 @@ export class Editor extends EventEmitter<EditorEvents> {
     } catch (e) {
       if (
         !(e instanceof Error) ||
-        !['[tiptap error]: Invalid JSON content', '[tiptap error]: Invalid HTML content'].includes(e.message)
+        !['[editorx error]: Invalid JSON content', '[editorx error]: Invalid HTML content'].includes(e.message)
       ) {
         // Not the content error we were expecting
         throw e
@@ -545,7 +545,7 @@ export class Editor extends EventEmitter<EditorEvents> {
     // Let’s store the editor instance in the DOM element.
     // So we’ll have access to it for tests.
     // @ts-ignore
-    const dom = this.view.dom as TiptapEditorHTMLElement
+    const dom = this.view.dom as EditorXHTMLElement
 
     dom.editor = this
   }

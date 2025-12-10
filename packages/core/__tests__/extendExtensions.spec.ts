@@ -1,7 +1,7 @@
-import { Extension, getExtensionField, Mark, Node } from '@tiptap/core'
+import { Extension, getExtensionField, Mark, Node } from '@editorx/core'
 import { describe, expect, it } from 'vitest'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   // Extension does not have a addAttributes defined, but we just want to test it anyway
   interface ExtensionConfig {
     // @ts-ignore - this is a dynamic key

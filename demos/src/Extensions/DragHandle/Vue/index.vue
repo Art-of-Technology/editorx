@@ -22,10 +22,10 @@
 </template>
 
 <script>
-import { DragHandle } from '@tiptap/extension-drag-handle-vue-3'
-import NodeRange from '@tiptap/extension-node-range'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import { DragHandle } from '@editorx/extension-drag-handle-vue-3'
+import NodeRange from '@editorx/extension-node-range'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 export default {
   components: {

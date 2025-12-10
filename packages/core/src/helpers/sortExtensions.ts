@@ -3,8 +3,8 @@ import { getExtensionField } from './getExtensionField.js'
 
 /**
  * Sort extensions by priority.
- * @param extensions An array of Tiptap extensions
- * @returns A sorted array of Tiptap extensions by priority
+ * @param extensions An array of EditorX extensions
+ * @returns A sorted array of EditorX extensions by priority
  */
 export function sortExtensions(extensions: Extensions): Extensions {
   const defaultPriority = 100

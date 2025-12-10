@@ -1,5 +1,5 @@
-import { InputRule, mergeAttributes, Node } from '@tiptap/core'
-import type { Node as PMNode } from '@tiptap/pm/model'
+import { InputRule, mergeAttributes, Node } from '@editorx/core'
+import type { Node as PMNode } from '@editorx/pm/model'
 import katex, { type KatexOptions } from 'katex'
 
 /**
@@ -34,7 +34,7 @@ export type BlockMathOptions = {
   onClick?: (node: PMNode, pos: number) => void
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     insertBlockMath: {
       /**
@@ -61,14 +61,14 @@ declare module '@tiptap/core' {
 }
 
 /**
- * BlockMath is a Tiptap extension for rendering block mathematical expressions using KaTeX.
+ * BlockMath is an EditorX extension for rendering block mathematical expressions using KaTeX.
  * It allows users to insert LaTeX formatted math expressions block within text.
  * It supports rendering, input rules for LaTeX syntax, and click handling for interaction.
  *
  * @example
  * ```javascript
- * import { BlockMath } from '@tiptap/extension-mathematics'
- * import { Editor } from '@tiptap/core'
+ * import { BlockMath } from '@editorx/extension-mathematics'
+ * import { Editor } from '@editorx/core'
  *
  * const editor = new Editor({
  *   extensions: [
@@ -236,10 +236,10 @@ export const BlockMath = Node.create<BlockMathOptions>({
     return ({ node, getPos }) => {
       const wrapper = document.createElement('div')
       const innerWrapper = document.createElement('div')
-      wrapper.className = 'tiptap-mathematics-render'
+      wrapper.className = 'editorx-mathematics-render'
 
       if (this.editor.isEditable) {
-        wrapper.classList.add('tiptap-mathematics-render--editable')
+        wrapper.classList.add('editorx-mathematics-render--editable')
       }
 
       innerWrapper.className = 'block-math-inner'

@@ -1,8 +1,8 @@
-import { liftTarget } from '@tiptap/pm/transform'
+import { liftTarget } from '@editorx/pm/transform'
 
 import type { RawCommands } from '../types.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     clearNodes: {
       /**

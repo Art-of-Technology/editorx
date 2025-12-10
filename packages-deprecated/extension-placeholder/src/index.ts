@@ -1,6 +1,6 @@
-import { Placeholder } from '@tiptap/extensions'
+import { Placeholder } from '@editorx/extensions'
 
-export type { PlaceholderOptions } from '@tiptap/extensions'
-export { Placeholder } from '@tiptap/extensions'
+export type { PlaceholderOptions } from '@editorx/extensions'
+export { Placeholder } from '@editorx/extensions'
 
 export default Placeholder

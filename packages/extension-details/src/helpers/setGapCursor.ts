@@ -1,8 +1,8 @@
-import type { Editor } from '@tiptap/core'
-import { findChildren, findParentNode } from '@tiptap/core'
-import { GapCursor } from '@tiptap/pm/gapcursor'
-import type { ResolvedPos } from '@tiptap/pm/model'
-import type { Selection } from '@tiptap/pm/state'
+import type { Editor } from '@editorx/core'
+import { findChildren, findParentNode } from '@editorx/core'
+import { GapCursor } from '@editorx/pm/gapcursor'
+import type { ResolvedPos } from '@editorx/pm/model'
+import type { Selection } from '@editorx/pm/state'
 
 import { isNodeVisible } from './isNodeVisible.js'
 

@@ -1,5 +1,5 @@
-import { Mark, mergeAttributes } from '@tiptap/core'
-import type { StyleParseRule } from '@tiptap/pm/model'
+import { Mark, mergeAttributes } from '@editorx/core'
+import type { StyleParseRule } from '@editorx/pm/model'
 
 export interface SubscriptExtensionOptions {
   /**
@@ -10,7 +10,7 @@ export interface SubscriptExtensionOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     subscript: {
       /**
@@ -34,7 +34,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create subscript text.
- * @see https://www.tiptap.dev/api/marks/subscript
+ * @see https://editorx.dev/api/marks/subscript
  */
 export const Subscript = Mark.create<SubscriptExtensionOptions>({
   name: 'subscript',

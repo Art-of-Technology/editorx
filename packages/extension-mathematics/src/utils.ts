@@ -1,5 +1,5 @@
-import type { Editor } from '@tiptap/core'
-import type { Transaction } from '@tiptap/pm/state'
+import type { Editor } from '@editorx/core'
+import type { Transaction } from '@editorx/pm/state'
 
 /**
  * Regular expression to match LaTeX math strings wrapped in single dollar signs.

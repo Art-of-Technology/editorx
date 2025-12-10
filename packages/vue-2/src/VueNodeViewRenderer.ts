@@ -1,7 +1,7 @@
-import type { DecorationWithType, NodeViewProps, NodeViewRenderer, NodeViewRendererOptions } from '@tiptap/core'
-import { NodeView } from '@tiptap/core'
-import type { Node as ProseMirrorNode } from '@tiptap/pm/model'
-import type { Decoration, DecorationSource, NodeView as ProseMirrorNodeView } from '@tiptap/pm/view'
+import type { DecorationWithType, NodeViewProps, NodeViewRenderer, NodeViewRendererOptions } from '@editorx/core'
+import { NodeView } from '@editorx/core'
+import type { Node as ProseMirrorNode } from '@editorx/pm/model'
+import type { Decoration, DecorationSource, NodeView as ProseMirrorNodeView } from '@editorx/pm/view'
 import type { VueConstructor } from 'vue'
 import { booleanProp, functionProp, objectProp } from 'vue-ts-types'
 

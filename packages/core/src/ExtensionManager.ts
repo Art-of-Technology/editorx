@@ -1,7 +1,7 @@
-import { keymap } from '@tiptap/pm/keymap'
-import type { Schema } from '@tiptap/pm/model'
-import type { Plugin } from '@tiptap/pm/state'
-import type { MarkViewConstructor, NodeViewConstructor } from '@tiptap/pm/view'
+import { keymap } from '@editorx/pm/keymap'
+import type { Schema } from '@editorx/pm/model'
+import type { Plugin } from '@editorx/pm/state'
+import type { MarkViewConstructor, NodeViewConstructor } from '@editorx/pm/view'
 
 import type { Editor } from './Editor.js'
 import {
@@ -90,7 +90,7 @@ export class ExtensionManager {
     const { editor } = this
 
     // With ProseMirror, first plugins within an array are executed first.
-    // In Tiptap, we provide the ability to override plugins,
+    // In EditorX, we provide the ability to override plugins,
     // so it feels more natural to run plugins at the end of an array first.
     // That’s why we have to reverse the `extensions` array and sort again
     // based on the `priority` option.
@@ -231,7 +231,7 @@ export class ExtensionManager {
               getPos: getPos as () => number,
               decorations,
               innerDecorations,
-              // tiptap-specific
+              // editorx-specific
               editor,
               extension,
               HTMLAttributes,
@@ -273,7 +273,7 @@ export class ExtensionManager {
               mark,
               view,
               inline,
-              // tiptap-specific
+              // editorx-specific
               editor,
               extension,
               HTMLAttributes,

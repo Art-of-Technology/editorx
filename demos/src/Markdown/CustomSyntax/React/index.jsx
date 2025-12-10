@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import Image from '@tiptap/extension-image'
-import { TableKit } from '@tiptap/extension-table'
-import { Markdown } from '@tiptap/markdown'
+import Image from '@editorx/extension-image'
+import { TableKit } from '@editorx/extension-table'
+import { Markdown } from '@editorx/markdown'
 import {
   createAtomBlockMarkdownSpec,
   createBlockMarkdownSpec,
@@ -11,8 +11,8 @@ import {
   Mark,
   Node,
   useEditor,
-} from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+} from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import { useState } from 'react'
 
 const CustomNode = Node.create({

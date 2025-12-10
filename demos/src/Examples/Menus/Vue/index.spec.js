@@ -4,7 +4,7 @@ context('/src/Examples/Menus/Vue/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.chain().focus().clearContent().run()
     })
   })
@@ -14,7 +14,7 @@ context('/src/Examples/Menus/Vue/', () => {
   })
 
   it('should show menu when text is selected', () => {
-    cy.get('.tiptap').type('Test').type('{selectall}')
+    cy.get('.editorx').type('Test').type('{selectall}')
 
     cy.get('body').find('.bubble-menu')
   })
@@ -36,11 +36,11 @@ context('/src/Examples/Menus/Vue/', () => {
 
   marks.forEach(mark => {
     it(`should apply ${mark.button} correctly`, () => {
-      cy.get('.tiptap').type('Test').type('{selectall}')
+      cy.get('.editorx').type('Test').type('{selectall}')
 
       cy.get('body').find('.bubble-menu').contains(mark.button).click()
 
-      cy.get('.tiptap').find(`p ${mark.tag}`)
+      cy.get('.editorx').find(`p ${mark.tag}`)
     })
   })
 })

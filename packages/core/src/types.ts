@@ -1,6 +1,6 @@
-import type { Mark as ProseMirrorMark, Node as ProseMirrorNode, ParseOptions, Slice } from '@tiptap/pm/model'
-import type { EditorState, Transaction } from '@tiptap/pm/state'
-import type { Mappable, Transform } from '@tiptap/pm/transform'
+import type { Mark as ProseMirrorMark, Node as ProseMirrorNode, ParseOptions, Slice } from '@editorx/pm/model'
+import type { EditorState, Transaction } from '@editorx/pm/state'
+import type { Mappable, Transform } from '@editorx/pm/transform'
 import type {
   Decoration,
   DecorationAttrs,
@@ -11,7 +11,7 @@ import type {
   NodeView,
   NodeViewConstructor,
   ViewMutationRecord,
-} from '@tiptap/pm/view'
+} from '@editorx/pm/view'
 
 import type { Editor } from './Editor.js'
 import type { Extendable } from './Extendable.js'
@@ -458,11 +458,11 @@ export interface EditorOptions {
 export type HTMLContent = string
 
 /**
- * A Tiptap JSON node or document. Tiptap JSON is the standard format for
- * storing and manipulating Tiptap content. It is equivalent to the JSON
+ * An EditorX JSON node or document. EditorX JSON is the standard format for
+ * storing and manipulating EditorX content. It is equivalent to the JSON
  * representation of a Prosemirror node.
  *
- * Tiptap JSON documents are trees of nodes. The root node is usually of type
+ * EditorX JSON documents are trees of nodes. The root node is usually of type
  * `doc`. Nodes can have other nodes as children. Nodes can also have marks and
  * attributes. Text nodes (nodes with type `text`) have a `text` property and no
  * children.
@@ -707,7 +707,7 @@ export interface NodeViewRendererProps {
    * But if you, for example, want to create a nested editor with the content, it may make sense to provide it with the inner decorations.
    */
   innerDecorations: Parameters<NodeViewConstructor>[4]
-  // tiptap-specific
+  // editorx-specific
   /**
    * The editor instance.
    */
@@ -741,7 +741,7 @@ export interface MarkViewRendererProps {
    * indicates whether the mark's content is inline
    */
   inline: Parameters<MarkViewConstructor>[2]
-  // tiptap-specific
+  // editorx-specific
   /**
    * The editor instance.
    */
@@ -852,7 +852,7 @@ export type MarkdownHelpers = {
 }
 
 /**
- * Helpers specifically for parsing markdown tokens into Tiptap JSON.
+ * Helpers specifically for parsing markdown tokens into EditorX JSON.
  * These are provided to extension parse handlers.
  */
 export type MarkdownParseHelpers = {

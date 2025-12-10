@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import { TableCell, TableKit } from '@tiptap/extension-table'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { TableCell, TableKit } from '@editorx/extension-table'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 const CustomTableCell = TableCell.extend({

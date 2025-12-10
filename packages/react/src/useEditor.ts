@@ -1,4 +1,4 @@
-import { type EditorOptions, Editor } from '@tiptap/core'
+import { type EditorOptions, Editor } from '@editorx/core'
 import type { DependencyList, MutableRefObject } from 'react'
 import { useDebugValue, useEffect, useRef, useState } from 'react'
 import { useSyncExternalStore } from 'use-sync-external-store/shim/index.js'
@@ -97,11 +97,11 @@ class EditorInstanceManager {
       if (isSSR || isNext) {
         if (isDev) {
           /**
-           * Throw an error in development, to make sure the developer is aware that tiptap cannot be SSR'd
+           * Throw an error in development, to make sure the developer is aware that editorx cannot be SSR'd
            * and that they need to set `immediatelyRender` to `false` to avoid hydration mismatches.
            */
           throw new Error(
-            'Tiptap Error: SSR has been detected, please set `immediatelyRender` explicitly to `false` to avoid hydration mismatches.',
+            'EditorX Error: SSR has been detected, please set `immediatelyRender` explicitly to `false` to avoid hydration mismatches.',
           )
         }
 
@@ -114,9 +114,9 @@ class EditorInstanceManager {
     }
 
     if (this.options.current.immediatelyRender && isSSR && isDev) {
-      // Warn in development, to make sure the developer is aware that tiptap cannot be SSR'd, set `immediatelyRender` to `false` to avoid hydration mismatches.
+      // Warn in development, to make sure the developer is aware that editorx cannot be SSR'd, set `immediatelyRender` to `false` to avoid hydration mismatches.
       throw new Error(
-        'Tiptap Error: SSR has been detected, and `immediatelyRender` has been set to `true` this is an unsupported configuration that may result in errors, explicitly set `immediatelyRender` to `false` to avoid hydration mismatches.',
+        'EditorX Error: SSR has been detected, and `immediatelyRender` has been set to `true` this is an unsupported configuration that may result in errors, explicitly set `immediatelyRender` to `false` to avoid hydration mismatches.',
       )
     }
 

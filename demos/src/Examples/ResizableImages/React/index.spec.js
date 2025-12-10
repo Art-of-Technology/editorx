@@ -4,9 +4,9 @@ context('/src/Nodes/Image/React/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.commands.setContent('<p>Example Text</p>')
-      cy.get('.tiptap').type('{selectall}')
+      cy.get('.editorx').type('{selectall}')
     })
   })
 
@@ -18,7 +18,7 @@ context('/src/Nodes/Image/React/', () => {
 
       cy.window().its('prompt').should('be.called')
 
-      cy.get('.tiptap').find('img').should('have.attr', 'src', 'foobar.png')
+      cy.get('.editorx').find('img').should('have.attr', 'src', 'foobar.png')
     })
   })
 })

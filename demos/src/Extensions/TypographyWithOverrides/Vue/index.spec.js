@@ -4,12 +4,12 @@ context('/src/Extensions/TypographyWithOverrides/Vue/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.commands.clearContent()
     })
   })
 
   it('should use correct override for rightArrow', () => {
-    cy.get('.tiptap').type('-> Hello!').should('contain', '=====> Hello!')
+    cy.get('.editorx').type('-> Hello!').should('contain', '=====> Hello!')
   })
 })

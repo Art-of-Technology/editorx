@@ -3,9 +3,9 @@
 </template>
 
 <script>
-import Link from '@tiptap/extension-link'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Link from '@editorx/extension-link'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 export default {
   components: {
@@ -45,7 +45,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   > * + * {
     margin-top: 0.75em;
   }

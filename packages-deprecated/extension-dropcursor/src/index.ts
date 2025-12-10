@@ -1,6 +1,6 @@
-import { Dropcursor } from '@tiptap/extensions'
+import { Dropcursor } from '@editorx/extensions'
 
-export type { DropcursorOptions } from '@tiptap/extensions'
-export { Dropcursor } from '@tiptap/extensions'
+export type { DropcursorOptions } from '@editorx/extensions'
+export { Dropcursor } from '@editorx/extensions'
 
 export default Dropcursor

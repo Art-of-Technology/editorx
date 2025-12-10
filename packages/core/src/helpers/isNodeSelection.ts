@@ -1,4 +1,4 @@
-import { NodeSelection } from '@tiptap/pm/state'
+import { NodeSelection } from '@editorx/pm/state'
 
 export function isNodeSelection(value: unknown): value is NodeSelection {
   return value instanceof NodeSelection

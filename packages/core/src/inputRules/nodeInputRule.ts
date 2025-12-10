@@ -1,4 +1,4 @@
-import type { NodeType } from '@tiptap/pm/model'
+import type { NodeType } from '@editorx/pm/model'
 
 import type { InputRuleFinder } from '../InputRule.js'
 import { InputRule } from '../InputRule.js'
@@ -8,7 +8,7 @@ import { callOrReturn } from '../utilities/callOrReturn.js'
 /**
  * Build an input rule that adds a node when the
  * matched text is typed into it.
- * @see https://tiptap.dev/docs/editor/extensions/custom-extensions/extend-existing#input-rules
+ * @see https://editorx.dev/docs/editor/extensions/custom-extensions/extend-existing#input-rules
  */
 export function nodeInputRule(config: {
   /**

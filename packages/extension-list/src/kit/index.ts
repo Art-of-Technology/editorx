@@ -1,4 +1,4 @@
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 import type { BulletListOptions } from '../bullet-list/index.js'
 import { BulletList } from '../bullet-list/index.js'
@@ -44,7 +44,7 @@ export interface ListKitOptions {
 /**
  * The table kit is a collection of table editor extensions.
  *
- * It’s a good starting point for building your own table in Tiptap.
+ * It’s a good starting point for building your own table in EditorX.
  */
 export const ListKit = Extension.create<ListKitOptions>({
   name: 'listKit',

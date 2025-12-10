@@ -1,5 +1,5 @@
-import { InputRule, mergeAttributes, Node } from '@tiptap/core'
-import type { Node as PMNode } from '@tiptap/pm/model'
+import { InputRule, mergeAttributes, Node } from '@editorx/core'
+import type { Node as PMNode } from '@editorx/pm/model'
 import katex, { type KatexOptions } from 'katex'
 
 /**
@@ -39,7 +39,7 @@ export type InlineMathOptions = {
   onClick?: (node: PMNode, pos: number) => void
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     inlineMath: {
       /**
@@ -66,14 +66,14 @@ declare module '@tiptap/core' {
 }
 
 /**
- * InlineMath is a Tiptap extension for rendering inline mathematical expressions using KaTeX.
+ * InlineMath is an EditorX extension for rendering inline mathematical expressions using KaTeX.
  * It allows users to insert LaTeX formatted math expressions inline within text.
  * It supports rendering, input rules for LaTeX syntax, and click handling for interaction.
  *
  * @example
  * ```javascript
- * import { InlineMath } from '@tiptap/extension-mathematics'
- * import { Editor } from '@tiptap/core'
+ * import { InlineMath } from '@editorx/extension-mathematics'
+ * import { Editor } from '@editorx/core'
  *
  * const editor = new Editor({
  *   extensions: [
@@ -238,10 +238,10 @@ export const InlineMath = Node.create<InlineMathOptions>({
 
     return ({ node, getPos }) => {
       const wrapper = document.createElement('span')
-      wrapper.className = 'tiptap-mathematics-render'
+      wrapper.className = 'editorx-mathematics-render'
 
       if (this.editor.isEditable) {
-        wrapper.classList.add('tiptap-mathematics-render--editable')
+        wrapper.classList.add('editorx-mathematics-render--editable')
       }
 
       wrapper.dataset.type = 'inline-math'

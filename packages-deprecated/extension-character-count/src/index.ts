@@ -1,6 +1,6 @@
-import { CharacterCount } from '@tiptap/extensions'
+import { CharacterCount } from '@editorx/extensions'
 
-export type { CharacterCountOptions } from '@tiptap/extensions'
-export { CharacterCount } from '@tiptap/extensions'
+export type { CharacterCountOptions } from '@editorx/extensions'
+export { CharacterCount } from '@editorx/extensions'
 
 export default CharacterCount

@@ -4,7 +4,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get paragraphs', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-paragraphs"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 16)
@@ -12,7 +12,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get list items', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-listitems"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 12)
@@ -20,7 +20,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get bullet lists', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-bulletlists"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 3)
@@ -28,7 +28,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get ordered lists', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-orderedlists"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -36,7 +36,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get blockquotes', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-blockquotes"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 3)
@@ -44,7 +44,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get images', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-images"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 4)
@@ -52,7 +52,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should get first blockquote', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-first-blockquote"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -64,7 +64,7 @@ context('/src/Examples/NodePos/React/', () => {
 
   describe('when querying by attribute', () => {
     it('should get square image', () => {
-      cy.get('.tiptap').then(() => {
+      cy.get('.editorx').then(() => {
         cy.get('button[data-testid="find-squared-image"]').click()
         cy.get('div[data-testid="found-nodes"]').should('exist')
         cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -73,7 +73,7 @@ context('/src/Examples/NodePos/React/', () => {
     })
 
     it('should get landsape image', () => {
-      cy.get('.tiptap').then(() => {
+      cy.get('.editorx').then(() => {
         cy.get('button[data-testid="find-landscape-image"]').click()
         cy.get('div[data-testid="found-nodes"]').should('exist')
         cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -82,7 +82,7 @@ context('/src/Examples/NodePos/React/', () => {
     })
 
     it('should get all landscape images', () => {
-      cy.get('.tiptap').then(() => {
+      cy.get('.editorx').then(() => {
         cy.get('button[data-testid="find-all-landscape-images"]').click()
         cy.get('div[data-testid="found-nodes"]').should('exist')
         cy.get('div[data-testid="found-node"]').should('have.length', 2)
@@ -92,7 +92,7 @@ context('/src/Examples/NodePos/React/', () => {
     })
 
     it('should get first landscape image with querySelectorAll', () => {
-      cy.get('.tiptap').then(() => {
+      cy.get('.editorx').then(() => {
         cy.get('button[data-testid="find-first-landscape-image-with-all-query"]').click()
         cy.get('div[data-testid="found-nodes"]').should('exist')
         cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -101,7 +101,7 @@ context('/src/Examples/NodePos/React/', () => {
     })
 
     it('should get portrait image inside blockquote', () => {
-      cy.get('.tiptap').then(() => {
+      cy.get('.editorx').then(() => {
         cy.get('button[data-testid="find-portrait-image-inside-blockquote"]').click()
         cy.get('div[data-testid="found-nodes"]').should('exist')
         cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -111,7 +111,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should find complex nodes', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-first-node"]').click()
       cy.get('div[data-testid="found-nodes"]').should('exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 1)
@@ -130,7 +130,7 @@ context('/src/Examples/NodePos/React/', () => {
   })
 
   it('should not find nodes that do not exist in document', () => {
-    cy.get('.tiptap').then(() => {
+    cy.get('.editorx').then(() => {
       cy.get('button[data-testid="find-nonexistent-node"]').click()
       cy.get('div[data-testid="found-nodes"]').should('not.exist')
       cy.get('div[data-testid="found-node"]').should('have.length', 0)

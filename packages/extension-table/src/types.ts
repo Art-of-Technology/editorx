@@ -1,6 +1,6 @@
-import type { ParentConfig } from '@tiptap/core'
+import type { ParentConfig } from '@editorx/core'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface NodeConfig<Options, Storage> {
     /**
      * A string or function to determine the role of the table.

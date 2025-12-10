@@ -1,9 +1,9 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import { Placeholder } from '@tiptap/extensions'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import Document from '@editorx/extension-document'
+import { Placeholder } from '@editorx/extensions'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 const CustomDocument = Document.extend({

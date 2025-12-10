@@ -8,9 +8,9 @@
 </template>
 
 <script>
-import Emoji, { gitHubEmojis } from '@tiptap/extension-emoji'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Emoji, { gitHubEmojis } from '@editorx/extension-emoji'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 import { defineComponent } from 'vue'
 
 import suggestion from './suggestion.js'
@@ -76,7 +76,7 @@ export default defineComponent({
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

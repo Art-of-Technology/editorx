@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import { EditorContent, useEditor } from '@tiptap/react'
-import { FloatingMenu } from '@tiptap/react/menus'
-import StarterKit from '@tiptap/starter-kit'
+import { EditorContent, useEditor } from '@editorx/react'
+import { FloatingMenu } from '@editorx/react/menus'
+import StarterKit from '@editorx/starter-kit'
 import React, { useEffect } from 'react'
 
 export default () => {

@@ -1,5 +1,5 @@
-import { type BubbleMenuPluginProps, BubbleMenuPlugin } from '@tiptap/extension-bubble-menu'
-import { useCurrentEditor } from '@tiptap/react'
+import { type BubbleMenuPluginProps, BubbleMenuPlugin } from '@editorx/extension-bubble-menu'
+import { useCurrentEditor } from '@editorx/react'
 import React, { useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 

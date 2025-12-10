@@ -1,7 +1,7 @@
-import type { Node as ProseMirrorNode } from '@tiptap/pm/model'
-import { Fragment } from '@tiptap/pm/model'
-import type { EditorState } from '@tiptap/pm/state'
-import { Plugin } from '@tiptap/pm/state'
+import type { Node as ProseMirrorNode } from '@editorx/pm/model'
+import { Fragment } from '@editorx/pm/model'
+import type { EditorState } from '@editorx/pm/state'
+import { Plugin } from '@editorx/pm/state'
 
 import { CommandManager } from './CommandManager.js'
 import type { Editor } from './Editor.js'
@@ -25,7 +25,7 @@ export type PasteRuleFinder =
 
 /**
  * Paste rules are used to react to pasted content.
- * @see https://tiptap.dev/docs/editor/extensions/custom-extensions/extend-existing#paste-rules
+ * @see https://editorx.dev/docs/editor/extensions/custom-extensions/extend-existing#paste-rules
  */
 export class PasteRule {
   find: PasteRuleFinder
@@ -83,7 +83,7 @@ const pasteRuleMatcherHandler = (
 
     if (pasteRuleMatch.replaceWith) {
       if (!pasteRuleMatch.text.includes(pasteRuleMatch.replaceWith)) {
-        console.warn('[tiptap warn]: "pasteRuleMatch.replaceWith" must be part of "pasteRuleMatch.text".')
+        console.warn('[editorx warn]: "pasteRuleMatch.replaceWith" must be part of "pasteRuleMatch.text".')
       }
 
       result.push(pasteRuleMatch.replaceWith)
@@ -172,7 +172,7 @@ function run(config: {
 }
 
 // When dragging across editors, must get another editor instance to delete selection content.
-let tiptapDragFromOtherEditor: Editor | null = null
+let editorxDragFromOtherEditor: Editor | null = null
 
 const createClipboardPasteEvent = (text: string) => {
   const event = new ClipboardEvent('paste', {
@@ -254,13 +254,13 @@ export function pasteRulesPlugin(props: { editor: Editor; rules: PasteRule[] }):
           dragSourceElement = view.dom.parentElement?.contains(event.target as Element) ? view.dom.parentElement : null
 
           if (dragSourceElement) {
-            tiptapDragFromOtherEditor = editor
+            editorxDragFromOtherEditor = editor
           }
         }
 
         const handleDragend = () => {
-          if (tiptapDragFromOtherEditor) {
-            tiptapDragFromOtherEditor = null
+          if (editorxDragFromOtherEditor) {
+            editorxDragFromOtherEditor = null
           }
         }
 
@@ -282,7 +282,7 @@ export function pasteRulesPlugin(props: { editor: Editor; rules: PasteRule[] }):
             dropEvent = event as DragEvent
 
             if (!isDroppedFromProseMirror) {
-              const dragFromOtherEditor = tiptapDragFromOtherEditor
+              const dragFromOtherEditor = editorxDragFromOtherEditor
 
               if (dragFromOtherEditor?.isEditable) {
                 // setTimeout to avoid the wrong content after drop, timeout arg can't be empty or 0

@@ -1,8 +1,8 @@
-import type { Editor } from '@tiptap/core'
-import { Extension, isNodeEmpty } from '@tiptap/core'
-import type { Node as ProsemirrorNode } from '@tiptap/pm/model'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import { Decoration, DecorationSet } from '@tiptap/pm/view'
+import type { Editor } from '@editorx/core'
+import { Extension, isNodeEmpty } from '@editorx/core'
+import type { Node as ProsemirrorNode } from '@editorx/pm/model'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import { Decoration, DecorationSet } from '@editorx/pm/view'
 
 export interface PlaceholderOptions {
   /**
@@ -58,7 +58,7 @@ export interface PlaceholderOptions {
 /**
  * This extension allows you to add a placeholder to your editor.
  * A placeholder is a text that appears when the editor or a node is empty.
- * @see https://www.tiptap.dev/api/extensions/placeholder
+ * @see https://editorx.dev/api/extensions/placeholder
  */
 export const Placeholder = Extension.create<PlaceholderOptions>({
   name: 'placeholder',

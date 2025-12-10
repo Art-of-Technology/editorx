@@ -1,10 +1,10 @@
 /* eslint-disable no-plusplus, @typescript-eslint/no-explicit-any */
-import type { DOMOutputSpecArray, Extensions, JSONContent } from '@tiptap/core'
-import type { DOMOutputSpec, Mark, Node } from '@tiptap/pm/model'
+import type { DOMOutputSpecArray, Extensions, JSONContent } from '@editorx/core'
+import type { DOMOutputSpec, Mark, Node } from '@editorx/pm/model'
 import React from 'react'
 
 import { renderJSONContentToReactElement } from '../../json/react/react.js'
-import type { TiptapStaticRendererOptions } from '../../json/renderer.js'
+import type { EditorXStaticRendererOptions } from '../../json/renderer.js'
 import { renderToElement } from '../extensionRenderer.js'
 
 /**
@@ -130,7 +130,7 @@ export function domOutputSpecToReactElement(
 
   // TODO support DOM elements? How to handle them?
   throw new Error(
-    '[tiptap error]: Unsupported DomOutputSpec type, check the `renderHTML` method output or implement a node mapping',
+    '[editorx error]: Unsupported DomOutputSpec type, check the `renderHTML` method output or implement a node mapping',
     {
       cause: content,
     },
@@ -151,7 +151,7 @@ export function renderToReactElement({
 }: {
   content: Node | JSONContent
   extensions: Extensions
-  options?: Partial<TiptapStaticRendererOptions<React.ReactNode, Mark, Node>>
+  options?: Partial<EditorXStaticRendererOptions<React.ReactNode, Mark, Node>>
 }): React.ReactNode {
   return renderToElement<React.ReactNode>({
     renderer: renderJSONContentToReactElement,

@@ -1,7 +1,7 @@
-import type { Extensions, JSONContent } from '@tiptap/core'
-import { findChildren, getSchema } from '@tiptap/core'
-import { Node } from '@tiptap/pm/model'
-import { EditorState } from '@tiptap/pm/state'
+import type { Extensions, JSONContent } from '@editorx/core'
+import { findChildren, getSchema } from '@editorx/core'
+import { Node } from '@editorx/pm/model'
+import { EditorState } from '@editorx/pm/state'
 
 import type { UniqueID } from './unique-id.js'
 
@@ -36,9 +36,9 @@ import type { UniqueID } from './unique-id.js'
  * //   ]
  * // }
  *
- * @param doc - A Tiptap JSON document to add unique IDs to.
+ * @param doc - An EditorX JSON document to add unique IDs to.
  * @param extensions - The extensions to use. Must include the `UniqueID` extension.
- * @returns The updated Tiptap JSON document, with the unique IDs added to the nodes.
+ * @returns The updated EditorX JSON document, with the unique IDs added to the nodes.
  */
 export function generateUniqueIds(doc: JSONContent, extensions: Extensions): JSONContent {
   // Find the UniqueID extension in the extensions array. If it's not found, throw an error.

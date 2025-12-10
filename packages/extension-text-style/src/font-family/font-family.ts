@@ -1,6 +1,6 @@
 import '../text-style/index.js'
 
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 export type FontFamilyOptions = {
   /**
@@ -11,7 +11,7 @@ export type FontFamilyOptions = {
   types: string[]
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     fontFamily: {
       /**
@@ -30,7 +30,7 @@ declare module '@tiptap/core' {
 }
 
 // @ts-ignore because the module is not found during dts build
-declare module '@tiptap/extension-text-style' {
+declare module '@editorx/extension-text-style' {
   interface TextStyleAttributes {
     fontFamily?: string | null
   }
@@ -38,7 +38,7 @@ declare module '@tiptap/extension-text-style' {
 
 /**
  * This extension allows you to set a font family for text.
- * @see https://www.tiptap.dev/api/extensions/font-family
+ * @see https://editorx.dev/api/extensions/font-family
  */
 export const FontFamily = Extension.create<FontFamilyOptions>({
   name: 'fontFamily',

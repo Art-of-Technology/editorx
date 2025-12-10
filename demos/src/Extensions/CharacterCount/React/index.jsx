@@ -1,10 +1,10 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { CharacterCount } from '@tiptap/extensions'
-import { EditorContent, useEditor, useEditorState } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { CharacterCount } from '@editorx/extensions'
+import { EditorContent, useEditor, useEditorState } from '@editorx/react'
 
 const limit = 280
 

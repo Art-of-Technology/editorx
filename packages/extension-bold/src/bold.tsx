@@ -1,5 +1,5 @@
-/** @jsxImportSource @tiptap/core */
-import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@tiptap/core'
+/** @jsxImportSource @editorx/core */
+import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@editorx/core'
 
 export interface BoldOptions {
   /**
@@ -10,7 +10,7 @@ export interface BoldOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     bold: {
       /**
@@ -51,7 +51,7 @@ export const underscorePasteRegex = /(?:^|\s)(__(?!\s+__)((?:[^_]+))__(?!\s+__))
 
 /**
  * This extension allows you to mark text as bold.
- * @see https://tiptap.dev/api/marks/bold
+ * @see https://editorx.dev/api/marks/bold
  */
 export const Bold = Mark.create<BoldOptions>({
   name: 'bold',

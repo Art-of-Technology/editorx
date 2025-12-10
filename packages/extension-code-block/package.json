@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-code-block",
-  "description": "code block extension for tiptap",
+  "name": "@editorx/extension-code-block",
+  "description": "code block extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,16 +31,16 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-code-block"
   },
   "scripts": {

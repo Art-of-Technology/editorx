@@ -4,14 +4,14 @@ import {
   type SetContentOptions as MarkdownSetContentOptions,
   commands,
   Extension,
-} from '@tiptap/core'
+} from '@editorx/core'
 import type { marked } from 'marked'
 
 import MarkdownManager from './MarkdownManager.js'
 import type { ContentType } from './types.js'
 import { assumeContentType } from './utils.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Editor {
     /**
      * Get the content of the editor as markdown.
@@ -167,7 +167,7 @@ export const Markdown = Extension.create<MarkdownExtensionOptions, MarkdownExten
   onBeforeCreate() {
     if (this.editor.markdown) {
       console.error(
-        '[tiptap][markdown]: There is already a `markdown` property on the editor instance. This might lead to unexpected behavior.',
+        '[editorx][markdown]: There is already a `markdown` property on the editor instance. This might lead to unexpected behavior.',
       )
       return
     }
@@ -197,13 +197,13 @@ export const Markdown = Extension.create<MarkdownExtensionOptions, MarkdownExten
 
     if (!this.editor.markdown) {
       throw new Error(
-        '[tiptap][markdown]: The `contentType` option is set to "markdown", but the Markdown extension is not added to the editor. Please add the Markdown extension to use this feature.',
+        '[editorx][markdown]: The `contentType` option is set to "markdown", but the Markdown extension is not added to the editor. Please add the Markdown extension to use this feature.',
       )
     }
 
     if (this.editor.options.content === undefined || typeof this.editor.options.content !== 'string') {
       throw new Error(
-        '[tiptap][markdown]: The `contentType` option is set to "markdown", but the initial content is not a string. Please provide the initial content as a markdown string.',
+        '[editorx][markdown]: The `contentType` option is set to "markdown", but the initial content is not a string. Please provide the initial content as a markdown string.',
       )
     }
 

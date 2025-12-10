@@ -1,20 +1,20 @@
 {
-  "name": "@tiptap/extension-drag-handle-react",
-  "description": "drag handle extension for tiptap with react",
+  "name": "@editorx/extension-drag-handle-react",
+  "description": "drag handle extension for EditorX with react",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-drag-handle-react"
   },
   "type": "module",
@@ -36,16 +36,16 @@
     "dist"
   ],
   "peerDependencies": {
-    "@tiptap/extension-drag-handle": "workspace:^",
-    "@tiptap/pm": "workspace:^",
-    "@tiptap/react": "workspace:^",
+    "@editorx/extension-drag-handle": "workspace:^",
+    "@editorx/pm": "workspace:^",
+    "@editorx/react": "workspace:^",
     "react": "^16.8 || ^17 || ^18 || ^19",
     "react-dom": "^16.8 || ^17 || ^18 || ^19"
   },
   "devDependencies": {
-    "@tiptap/extension-drag-handle": "workspace:^",
-    "@tiptap/pm": "workspace:^",
-    "@tiptap/react": "workspace:^",
+    "@editorx/extension-drag-handle": "workspace:^",
+    "@editorx/pm": "workspace:^",
+    "@editorx/react": "workspace:^",
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
     "react": "^18.0.0",

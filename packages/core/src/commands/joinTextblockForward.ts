@@ -1,8 +1,8 @@
-import { joinTextblockForward as originalCommand } from '@tiptap/pm/commands'
+import { joinTextblockForward as originalCommand } from '@editorx/pm/commands'
 
 import type { RawCommands } from '../types.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     joinTextblockForward: {
       /**

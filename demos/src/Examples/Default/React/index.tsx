@@ -1,9 +1,9 @@
 import './styles.scss'
 
-import { TextStyleKit } from '@tiptap/extension-text-style'
-import type { Editor } from '@tiptap/react'
-import { EditorContent, useEditor, useEditorState } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { TextStyleKit } from '@editorx/extension-text-style'
+import type { Editor } from '@editorx/react'
+import { EditorContent, useEditor, useEditorState } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 const extensions = [TextStyleKit, StarterKit]

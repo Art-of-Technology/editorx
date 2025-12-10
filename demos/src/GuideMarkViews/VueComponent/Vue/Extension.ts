@@ -1,5 +1,5 @@
-import { Mark } from '@tiptap/core'
-import { VueMarkViewRenderer } from '@tiptap/vue-3'
+import { Mark } from '@editorx/core'
+import { VueMarkViewRenderer } from '@editorx/vue-3'
 
 import Component from './Component.vue'
 

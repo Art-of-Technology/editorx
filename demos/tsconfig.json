@@ -6,10 +6,10 @@
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "paths": {
-      "@tiptap/pm/*": ["./packages/pm/*/index.ts"],
-      "@tiptap/static-renderer/pm/*": ["./packages/static-renderer/src/pm/*"],
-      "@tiptap/static-renderer/json/*": ["./packages/static-renderer/src/json/*"],
-      "@tiptap/*": ["./packages/*/src/index.ts", "./packages-deprecated/*/src/index.ts"]
+      "@editorx/pm/*": ["./packages/pm/*/index.ts"],
+      "@editorx/static-renderer/pm/*": ["./packages/static-renderer/src/pm/*"],
+      "@editorx/static-renderer/json/*": ["./packages/static-renderer/src/json/*"],
+      "@editorx/*": ["./packages/*/src/index.ts", "./packages-deprecated/*/src/index.ts"]
     }
   },
   "include": [

@@ -1,5 +1,5 @@
-import { mergeAttributes, Node } from '@tiptap/core'
-import { ReactNodeViewRenderer } from '@tiptap/react'
+import { mergeAttributes, Node } from '@editorx/core'
+import { ReactNodeViewRenderer } from '@editorx/react'
 
 import Component from './Component.js'
 

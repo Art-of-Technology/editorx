@@ -1,4 +1,4 @@
-import { mergeAttributes, Node, wrappingInputRule } from '@tiptap/core'
+import { mergeAttributes, Node, wrappingInputRule } from '@editorx/core'
 
 import { buildNestedStructure, collectOrderedListItems, parseListItems } from './utils.js'
 
@@ -35,7 +35,7 @@ export interface OrderedListOptions {
   keepAttributes: boolean
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     orderedList: {
       /**
@@ -55,8 +55,8 @@ export const orderedListInputRegex = /^(\d+)\.\s$/
 /**
  * This extension allows you to create ordered lists.
  * This requires the ListItem extension
- * @see https://www.tiptap.dev/api/nodes/ordered-list
- * @see https://www.tiptap.dev/api/nodes/list-item
+ * @see https://editorx.dev/api/nodes/ordered-list
+ * @see https://editorx.dev/api/nodes/list-item
  */
 export const OrderedList = Node.create<OrderedListOptions>({
   name: 'orderedList',

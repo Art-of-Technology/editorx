@@ -1,5 +1,5 @@
-import { canInsertNode, isNodeSelection, mergeAttributes, Node, nodeInputRule } from '@tiptap/core'
-import { NodeSelection, TextSelection } from '@tiptap/pm/state'
+import { canInsertNode, isNodeSelection, mergeAttributes, Node, nodeInputRule } from '@editorx/core'
+import { NodeSelection, TextSelection } from '@editorx/pm/state'
 
 export interface HorizontalRuleOptions {
   /**
@@ -16,7 +16,7 @@ export interface HorizontalRuleOptions {
   nextNodeType: string
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     horizontalRule: {
       /**
@@ -30,7 +30,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to insert horizontal rules.
- * @see https://www.tiptap.dev/api/nodes/horizontal-rule
+ * @see https://editorx.dev/api/nodes/horizontal-rule
  */
 export const HorizontalRule = Node.create<HorizontalRuleOptions>({
   name: 'horizontalRule',

@@ -1,5 +1,5 @@
-import { Extension } from '@tiptap/core'
-import Suggestion from '@tiptap/suggestion'
+import { Extension } from '@editorx/core'
+import Suggestion from '@editorx/suggestion'
 
 export default Extension.create({
   name: 'commands',

@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import { getHierarchicalIndexes, TableOfContents } from '@tiptap/extension-table-of-contents'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { getHierarchicalIndexes, TableOfContents } from '@editorx/extension-table-of-contents'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React, { useState } from 'react'
 
 import { content as bookContent } from '../content.js'

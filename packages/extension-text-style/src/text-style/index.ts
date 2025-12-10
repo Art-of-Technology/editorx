@@ -1,4 +1,4 @@
-import { Mark, mergeAttributes } from '@tiptap/core'
+import { Mark, mergeAttributes } from '@editorx/core'
 
 import type { TextStyleAttributes } from '../index.js'
 
@@ -19,7 +19,7 @@ export interface TextStyleOptions {
   mergeNestedSpanStyles: boolean
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     textStyle: {
       /**
@@ -83,7 +83,7 @@ const mergeNestedSpanStyles = (element: HTMLElement) => {
 /**
  * This extension allows you to create text styles. It is required by default
  * for the `text-color` and `font-family` extensions.
- * @see https://www.tiptap.dev/api/marks/text-style
+ * @see https://www.editorx.dev/api/marks/text-style
  */
 export const TextStyle = Mark.create<TextStyleOptions>({
   name: 'textStyle',

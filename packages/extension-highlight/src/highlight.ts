@@ -1,4 +1,4 @@
-import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@tiptap/core'
+import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@editorx/core'
 
 export interface HighlightOptions {
   /**
@@ -16,7 +16,7 @@ export interface HighlightOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     highlight: {
       /**
@@ -52,7 +52,7 @@ export const pasteRegex = /(?:^|\s)(==(?!\s+==)((?:[^=]+))==(?!\s+==))/g
 
 /**
  * This extension allows you to highlight text.
- * @see https://www.tiptap.dev/api/marks/highlight
+ * @see https://editorx.dev/api/marks/highlight
  */
 export const Highlight = Mark.create<HighlightOptions>({
   name: 'highlight',

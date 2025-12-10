@@ -1,6 +1,6 @@
-import { TaskItem } from '@tiptap/extension-list'
+import { TaskItem } from '@editorx/extension-list'
 
-export type { TaskItemOptions } from '@tiptap/extension-list'
-export { TaskItem } from '@tiptap/extension-list'
+export type { TaskItemOptions } from '@editorx/extension-list'
+export { TaskItem } from '@editorx/extension-list'
 
 export default TaskItem

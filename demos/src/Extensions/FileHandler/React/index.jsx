@@ -1,12 +1,12 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import FileHandler from '@tiptap/extension-file-handler'
-import Heading from '@tiptap/extension-heading'
-import Image from '@tiptap/extension-image'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import FileHandler from '@editorx/extension-file-handler'
+import Heading from '@editorx/extension-heading'
+import Image from '@editorx/extension-image'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 export default () => {

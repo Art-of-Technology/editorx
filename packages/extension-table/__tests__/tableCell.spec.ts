@@ -1,12 +1,12 @@
-import { Editor } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import { Table, TableCell, TableHeader, TableRow } from '@tiptap/extension-table'
-import Text from '@tiptap/extension-text'
+import { Editor } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import { Table, TableCell, TableHeader, TableRow } from '@editorx/extension-table'
+import Text from '@editorx/extension-text'
 import { describe, expect, it } from 'vitest'
 
 describe('extension table cell', () => {
-  const editorElClass = 'tiptap'
+  const editorElClass = 'editorx'
   let editor: Editor | null = null
 
   const createEditorEl = () => {

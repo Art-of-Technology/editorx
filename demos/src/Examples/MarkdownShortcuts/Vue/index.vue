@@ -3,10 +3,10 @@
 </template>
 
 <script>
-import Highlight from '@tiptap/extension-highlight'
-import Typography from '@tiptap/extension-typography'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Highlight from '@editorx/extension-highlight'
+import Typography from '@editorx/extension-typography'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 export default {
   components: {
@@ -50,7 +50,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

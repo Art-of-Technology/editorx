@@ -1,5 +1,5 @@
-import { NodeSelection } from '@tiptap/pm/state'
-import type { NodeView as ProseMirrorNodeView, ViewMutationRecord } from '@tiptap/pm/view'
+import { NodeSelection } from '@editorx/pm/state'
+import type { NodeView as ProseMirrorNodeView, ViewMutationRecord } from '@editorx/pm/view'
 
 import type { Editor as CoreEditor } from './Editor.js'
 import type { DecorationWithType, NodeViewRendererOptions, NodeViewRendererProps } from './types.js'
@@ -8,7 +8,7 @@ import { isiOS } from './utilities/isiOS.js'
 
 /**
  * Node views are used to customize the rendered DOM structure of a node.
- * @see https://tiptap.dev/guide/node-views
+ * @see https://editorx.dev/guide/node-views
  */
 export class NodeView<
   Component,

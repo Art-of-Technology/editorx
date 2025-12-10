@@ -1,4 +1,4 @@
-export const style = `.tiptap-invisible-character {
+export const style = `.editorx-invisible-character {
   height: 0;
   padding: 0;
   pointer-events: none;
@@ -6,7 +6,7 @@ export const style = `.tiptap-invisible-character {
   width: 0;
 }
 
-.tiptap-invisible-character::before {
+.editorx-invisible-character::before {
   caret-color: inherit;
   color: #aaa;
   display: inline-block;
@@ -16,26 +16,26 @@ export const style = `.tiptap-invisible-character {
   width: 0;
 }
 
-.tiptap-invisible-character--space::before {
+.editorx-invisible-character--space::before {
   content: '·'
 }
 
-.tiptap-invisible-character--break::before {
+.editorx-invisible-character--break::before {
   content: '¬'
 }
 
-.tiptap-invisible-character--paragraph::before {
+.editorx-invisible-character--paragraph::before {
   content: '¶'
 }
 
-.tiptap-invisible-character + img.ProseMirror-separator {
+.editorx-invisible-character + img.ProseMirror-separator {
   height: 0 !important;
   pointer-events: none;
   user-select: none;
   width: 0 !important;
 }
 
-.is-empty[data-placeholder].has-focus > .tiptap-invisible-character {
+.is-empty[data-placeholder].has-focus > .editorx-invisible-character {
   display: none;
 }
 `

@@ -80,9 +80,9 @@
 </template>
 
 <script>
-import { TableCell, TableKit } from '@tiptap/extension-table'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import { TableCell, TableKit } from '@editorx/extension-table'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 const CustomTableCell = TableCell.extend({
   addAttributes() {
@@ -203,7 +203,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

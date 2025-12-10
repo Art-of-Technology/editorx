@@ -1,8 +1,8 @@
-import type { Editor, Range } from '@tiptap/core'
-import type { EditorState } from '@tiptap/pm/state'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import type { EditorView } from '@tiptap/pm/view'
-import { Decoration, DecorationSet } from '@tiptap/pm/view'
+import type { Editor, Range } from '@editorx/core'
+import type { EditorState } from '@editorx/pm/state'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import type { EditorView } from '@editorx/pm/view'
+import { Decoration, DecorationSet } from '@editorx/pm/view'
 
 import { findSuggestionMatch as defaultFindSuggestionMatch } from './findSuggestionMatch.js'
 
@@ -182,7 +182,7 @@ export const SuggestionPluginKey = new PluginKey('suggestion')
 
 /**
  * This utility allows you to create suggestions.
- * @see https://tiptap.dev/api/utilities/suggestion
+ * @see https://editorx.dev/api/utilities/suggestion
  */
 export function Suggestion<I = any, TSelected = any>({
   pluginKey = SuggestionPluginKey,
@@ -206,7 +206,7 @@ export function Suggestion<I = any, TSelected = any>({
   const renderer = render?.()
 
   // Gets the DOM rectangle corresponding to the current editor cursor anchor position
-  // Calculates screen coordinates based on Tiptap's cursor position and converts to a DOMRect object
+  // Calculates screen coordinates based on EditorX's cursor position and converts to a DOMRect object
   const getAnchorClientRect = () => {
     const pos = editor.state.selection.$anchor.pos
     const coords = editor.view.coordsAtPos(pos)
@@ -401,7 +401,7 @@ export function Suggestion<I = any, TSelected = any>({
 
         // We can only be suggesting if the view is editable, and:
         //   * there is no selection, or
-        //   * a composition is active (see: https://github.com/ueberdosis/tiptap/issues/1449)
+        //   * a composition is active (see: https://github.com/ueberdosis/editorx/issues/1449)
         if (isEditable && (empty || editor.view.composing)) {
           // Reset active state if we just left the previous suggestion range
           if ((from < prev.range.from || from > prev.range.to) && !composing && !prev.composing) {

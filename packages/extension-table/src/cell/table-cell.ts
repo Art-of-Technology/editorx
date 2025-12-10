@@ -1,6 +1,6 @@
 import '../types.js'
 
-import { mergeAttributes, Node } from '@tiptap/core'
+import { mergeAttributes, Node } from '@editorx/core'
 
 export interface TableCellOptions {
   /**
@@ -13,7 +13,7 @@ export interface TableCellOptions {
 
 /**
  * This extension allows you to create table cells.
- * @see https://www.tiptap.dev/api/nodes/table-cell
+ * @see https://editorx.dev/api/nodes/table-cell
  */
 export const TableCell = Node.create<TableCellOptions>({
   name: 'tableCell',

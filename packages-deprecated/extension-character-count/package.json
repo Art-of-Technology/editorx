@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-character-count",
-  "description": "font family extension for tiptap",
+  "name": "@editorx/extension-character-count",
+  "description": "font family extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,14 +31,14 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/extensions": "workspace:^"
+    "@editorx/extensions": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/extensions": "workspace:^"
+    "@editorx/extensions": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages-deprecated/extension-character-count"
   },
   "scripts": {

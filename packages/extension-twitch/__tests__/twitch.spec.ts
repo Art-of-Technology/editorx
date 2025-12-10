@@ -1,15 +1,15 @@
-import { Editor } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import Twitch from '@tiptap/extension-twitch'
+import { Editor } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import Twitch from '@editorx/extension-twitch'
 import { describe, expect, it } from 'vitest'
 
 /**
  * Most Twitch tests should actually exist in the demo/ app folder
  */
 describe('extension-twitch', () => {
-  const editorElClass = 'tiptap'
+  const editorElClass = 'editorx'
   let editor: Editor | null = null
 
   const createEditorEl = () => {

@@ -3,11 +3,11 @@
 </template>
 
 <script>
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import Typography from '@tiptap/extension-typography'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import Typography from '@editorx/extension-typography'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 export default {
   components: {
@@ -38,7 +38,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

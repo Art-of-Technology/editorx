@@ -7,9 +7,9 @@ import {
   getExtensionField,
   mergeAttributes,
   Node,
-} from '@tiptap/core'
-import type { DOMOutputSpec, Node as ProseMirrorNode } from '@tiptap/pm/model'
-import { TextSelection } from '@tiptap/pm/state'
+} from '@editorx/core'
+import type { DOMOutputSpec, Node as ProseMirrorNode } from '@editorx/pm/model'
+import { TextSelection } from '@editorx/pm/state'
 import {
   addColumnAfter,
   addColumnBefore,
@@ -28,8 +28,8 @@ import {
   tableEditing,
   toggleHeader,
   toggleHeaderCell,
-} from '@tiptap/pm/tables'
-import type { EditorView, NodeView } from '@tiptap/pm/view'
+} from '@editorx/pm/tables'
+import type { EditorView, NodeView } from '@editorx/pm/view'
 
 import { TableView } from './TableView.js'
 import { createColGroup } from './utilities/createColGroup.js'
@@ -100,7 +100,7 @@ export interface TableOptions {
   allowTableNodeSelection: boolean
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     table: {
       /**
@@ -245,7 +245,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create tables.
- * @see https://www.tiptap.dev/api/nodes/table
+ * @see https://editorx.dev/api/nodes/table
  */
 export const Table = Node.create<TableOptions>({
   name: 'table',

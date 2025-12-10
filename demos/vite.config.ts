@@ -23,7 +23,7 @@ const getPackageDependencies = () => {
             }
 
             paths.push({
-              find: `@tiptap/${name}/${subPkgName}`,
+              find: `@editorx/${name}/${subPkgName}`,
               replacement: resolve(`../${path}/${name}/${subPkgName}/index.ts`),
             })
           })
@@ -32,6 +32,7 @@ const getPackageDependencies = () => {
           name === 'extension-table' ||
           name === 'extensions' ||
           name === 'extension-list' ||
+          name === 'extension-ai' ||
           name === 'react' ||
           name === 'vue-2' ||
           name === 'vue-3'
@@ -40,13 +41,13 @@ const getPackageDependencies = () => {
             const subPkgName = subName.replace(`../${path}/${name}/src/`, '')
 
             paths.push({
-              find: `@tiptap/${name}/${subPkgName}`,
+              find: `@editorx/${name}/${subPkgName}`,
               replacement: resolve(`../${path}/${name}/src/${subPkgName}/index.ts`),
             })
           })
-          paths.push({ find: `@tiptap/${name}`, replacement: resolve(`../${path}/${name}/src/index.ts`) })
+          paths.push({ find: `@editorx/${name}`, replacement: resolve(`../${path}/${name}/src/index.ts`) })
         } else {
-          paths.push({ find: `@tiptap/${name}`, replacement: resolve(`../${path}/${name}/src/index.ts`) })
+          paths.push({ find: `@editorx/${name}`, replacement: resolve(`../${path}/${name}/src/index.ts`) })
         }
       })
   }
@@ -55,8 +56,8 @@ const getPackageDependencies = () => {
   collectPackageInformation('packages-deprecated')
 
   // Handle the JSX runtime alias
-  paths.unshift({ find: '@tiptap/core/jsx-runtime', replacement: resolve('../packages/core/src/jsx-runtime.ts') })
-  paths.unshift({ find: '@tiptap/core/jsx-dev-runtime', replacement: resolve('../packages/core/src/jsx-runtime.ts') })
+  paths.unshift({ find: '@editorx/core/jsx-runtime', replacement: resolve('../packages/core/src/jsx-runtime.ts') })
+  paths.unshift({ find: '@editorx/core/jsx-dev-runtime', replacement: resolve('../packages/core/src/jsx-runtime.ts') })
 
   return paths
 }

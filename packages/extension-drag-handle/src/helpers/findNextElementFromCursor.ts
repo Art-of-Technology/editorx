@@ -1,6 +1,6 @@
-import type { Editor } from '@tiptap/core'
-import type { Node } from '@tiptap/pm/model'
-import type { EditorView } from '@tiptap/pm/view'
+import type { Editor } from '@editorx/core'
+import type { Node } from '@editorx/pm/model'
+import type { EditorView } from '@editorx/pm/view'
 
 export type FindElementNextToCoords = {
   x: number

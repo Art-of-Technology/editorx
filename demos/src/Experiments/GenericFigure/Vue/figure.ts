@@ -1,5 +1,5 @@
-import { mergeAttributes, Node } from '@tiptap/core'
-import { Plugin } from '@tiptap/pm/state'
+import { mergeAttributes, Node } from '@editorx/core'
+import { Plugin } from '@editorx/pm/state'
 
 export const Figure = Node.create({
   name: 'figure',

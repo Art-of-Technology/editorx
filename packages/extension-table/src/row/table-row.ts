@@ -1,6 +1,6 @@
 import '../types.js'
 
-import { mergeAttributes, Node } from '@tiptap/core'
+import { mergeAttributes, Node } from '@editorx/core'
 
 export interface TableRowOptions {
   /**
@@ -13,7 +13,7 @@ export interface TableRowOptions {
 
 /**
  * This extension allows you to create table rows.
- * @see https://www.tiptap.dev/api/nodes/table-row
+ * @see https://editorx.dev/api/nodes/table-row
  */
 export const TableRow = Node.create<TableRowOptions>({
   name: 'tableRow',

@@ -1,6 +1,6 @@
-import type { KeyboardShortcutCommand } from '@tiptap/core'
-import { mergeAttributes, Node, renderNestedMarkdownContent, wrappingInputRule } from '@tiptap/core'
-import type { Node as ProseMirrorNode } from '@tiptap/pm/model'
+import type { KeyboardShortcutCommand } from '@editorx/core'
+import { mergeAttributes, Node, renderNestedMarkdownContent, wrappingInputRule } from '@editorx/core'
+import type { Node as ProseMirrorNode } from '@editorx/pm/model'
 
 export interface TaskItemOptions {
   /**
@@ -53,7 +53,7 @@ export const inputRegex = /^\s*(\[([( |x])?\])\s$/
 
 /**
  * This extension allows you to create task items.
- * @see https://www.tiptap.dev/api/nodes/task-item
+ * @see https://www.editorx.dev/api/nodes/task-item
  */
 export const TaskItem = Node.create<TaskItemOptions>({
   name: 'taskItem',

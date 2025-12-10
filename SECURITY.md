@@ -2,13 +2,13 @@
 
 ## Reporting Vulnerabilities
 
-If you discover a security vulnerability in Tiptap, please report it responsibly. We appreciate your help in keeping our users safe.
+If you discover a security vulnerability in EditorX, please report it responsibly. We appreciate your help in keeping our users safe.
 
 ### How to Report
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Send details to security@tiptap.dev. Include a description of the vulnerability, steps to reproduce, and any potential impact.
+Open a security advisory on GitHub or contact the maintainers directly. Include a description of the vulnerability, steps to reproduce, and any potential impact.
 
 We will acknowledge receipt within 48 hours and provide updates as we investigate.
 
@@ -25,8 +25,4 @@ We follow responsible disclosure practices and will credit reporters unless requ
 
 ## Scope
 
-This policy applies to all Tiptap packages and related infrastructure. Reports are handled through our established vulnerability management process.
-
-## Contact
-
-For questions, email security@tiptap.dev or humans@tiptap.dev.
+This policy applies to all EditorX packages and related infrastructure.

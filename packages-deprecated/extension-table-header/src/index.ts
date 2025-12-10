@@ -1,6 +1,6 @@
-import { TableHeader } from '@tiptap/extension-table'
+import { TableHeader } from '@editorx/extension-table'
 
-export type { TableHeaderOptions } from '@tiptap/extension-table'
-export { TableHeader } from '@tiptap/extension-table'
+export type { TableHeaderOptions } from '@editorx/extension-table'
+export { TableHeader } from '@editorx/extension-table'
 
 export default TableHeader

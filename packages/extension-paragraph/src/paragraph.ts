@@ -1,4 +1,4 @@
-import { mergeAttributes, Node } from '@tiptap/core'
+import { mergeAttributes, Node } from '@editorx/core'
 
 export interface ParagraphOptions {
   /**
@@ -9,7 +9,7 @@ export interface ParagraphOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     paragraph: {
       /**
@@ -23,7 +23,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create paragraphs.
- * @see https://www.tiptap.dev/api/nodes/paragraph
+ * @see https://editorx.dev/api/nodes/paragraph
  */
 export const Paragraph = Node.create<ParagraphOptions>({
   name: 'paragraph',

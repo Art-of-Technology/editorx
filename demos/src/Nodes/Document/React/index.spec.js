@@ -4,13 +4,13 @@ context('/src/Nodes/Document/React/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.commands.setContent('<p></p>')
     })
   })
 
   it('should return the document in as json', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       const json = editor.getJSON()
 
       expect(json).to.deep.equal({

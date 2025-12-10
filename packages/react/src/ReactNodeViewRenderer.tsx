@@ -4,10 +4,10 @@ import type {
   NodeViewRenderer,
   NodeViewRendererOptions,
   NodeViewRendererProps,
-} from '@tiptap/core'
-import { getRenderedAttributes, NodeView } from '@tiptap/core'
-import type { Node, Node as ProseMirrorNode } from '@tiptap/pm/model'
-import type { Decoration, DecorationSource, NodeView as ProseMirrorNodeView } from '@tiptap/pm/view'
+} from '@editorx/core'
+import { getRenderedAttributes, NodeView } from '@editorx/core'
+import type { Node, Node as ProseMirrorNode } from '@editorx/pm/model'
+import type { Decoration, DecorationSource, NodeView as ProseMirrorNodeView } from '@editorx/pm/view'
 import type { ComponentType, NamedExoticComponent } from 'react'
 import { createElement, createRef, memo } from 'react'
 

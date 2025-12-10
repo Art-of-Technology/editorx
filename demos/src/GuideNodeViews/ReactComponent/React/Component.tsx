@@ -1,5 +1,5 @@
-import type { ReactNodeViewProps } from '@tiptap/react'
-import { NodeViewWrapper } from '@tiptap/react'
+import type { ReactNodeViewProps } from '@editorx/react'
+import { NodeViewWrapper } from '@editorx/react'
 import React from 'react'
 
 export default (props: ReactNodeViewProps<HTMLLabelElement>) => {

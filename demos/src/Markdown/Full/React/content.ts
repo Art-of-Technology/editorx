@@ -6,7 +6,7 @@ This demo showcases **bidirectional** markdown support in Tiptap with extended f
 
 - **Bold text** and *italic text*
 - \`inline code\` and code blocks
-- [Links](https://tiptap.dev)
+- [Links](https://editorx.dev)
 - Lists and more!
 
 ## Extended Features
@@ -48,8 +48,8 @@ This demo showcases **bidirectional** markdown support in Tiptap with extended f
 Tiptap supports \`inline code\` and full code blocks:
 
 \`\`\`javascript
-import { Editor } from '@tiptap/core'
-import { StarterKit } from '@tiptap/starter-kit'
+import { Editor } from '@editorx/core'
+import { StarterKit } from '@editorx/starter-kit'
 
 const editor = new Editor({
   extensions: [StarterKit],
@@ -87,7 +87,7 @@ Where can I learn how to use Tiptap?
 
 :::detailsContent
 
-You can learn how to use Tiptap by visiting the [official documentation](https://tiptap.dev/docs).
+You can learn how to use Tiptap by visiting the [official documentation](https://editorx.dev/docs).
 
 :::
 

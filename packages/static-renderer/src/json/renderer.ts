@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import type { MarkType, NodeType } from '@tiptap/core'
+import type { MarkType, NodeType } from '@editorx/core'
 
 /**
  * Props for a node renderer
@@ -22,7 +22,7 @@ export type NodeProps<TNodeType = any, TChildren = any> = {
    */
   renderElement: (props: {
     /**
-     * Tiptap JSON content to render
+     * EditorX JSON content to render
      */
     content: TNodeType
     /**
@@ -54,7 +54,7 @@ export type MarkProps<TMarkType = any, TChildren = any, TNodeType = any> = {
   parent?: TNodeType
 }
 
-export type TiptapStaticRendererOptions<
+export type EditorXStaticRendererOptions<
   /**
    * The return type of the render function (e.g. React.ReactNode, string)
    */
@@ -103,8 +103,8 @@ export type TiptapStaticRendererOptions<
 }
 
 /**
- * Tiptap Static Renderer
- * ----------------------
+ * EditorX Static Renderer
+ * -----------------------
  *
  * This function is a basis to allow for different renderers to be created.
  * Generic enough to be able to statically render Prosemirror JSON or Prosemirror Nodes.
@@ -113,7 +113,7 @@ export type TiptapStaticRendererOptions<
  * and renders it using a mapping of node types to React components or even to a string.
  * This function is used as the basis to create the `reactRenderer` and `stringRenderer` functions.
  */
-export function TiptapStaticRenderer<
+export function EditorXStaticRenderer<
   /**
    * The return type of the render function (e.g. React.ReactNode, string)
    */
@@ -162,17 +162,17 @@ export function TiptapStaticRenderer<
     markMapping,
     unhandledNode,
     unhandledMark,
-  }: TiptapStaticRendererOptions<TReturnType, TMarkType, TNodeType, TNodeRender, TMarkRender>,
+  }: EditorXStaticRendererOptions<TReturnType, TMarkType, TNodeType, TNodeRender, TMarkRender>,
 ) {
   /**
-   * Render Tiptap JSON and all its children using the provided node and mark mappings.
+   * Render EditorX JSON and all its children using the provided node and mark mappings.
    */
   return function renderContent({
     content,
     parent,
   }: {
     /**
-     * Tiptap JSON content to render
+     * EditorX JSON content to render
      */
     content: TNodeType
     /**

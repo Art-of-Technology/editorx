@@ -1,4 +1,4 @@
-import { mergeAttributes, Node, parseIndentedBlocks } from '@tiptap/core'
+import { mergeAttributes, Node, parseIndentedBlocks } from '@editorx/core'
 
 export interface TaskListOptions {
   /**
@@ -16,7 +16,7 @@ export interface TaskListOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     taskList: {
       /**
@@ -30,7 +30,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create task lists.
- * @see https://www.tiptap.dev/api/nodes/task-list
+ * @see https://editorx.dev/api/nodes/task-list
  */
 export const TaskList = Node.create<TaskListOptions>({
   name: 'taskList',

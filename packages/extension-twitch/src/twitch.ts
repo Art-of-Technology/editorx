@@ -1,4 +1,4 @@
-import { createAtomBlockMarkdownSpec, mergeAttributes, Node, nodePasteRule } from '@tiptap/core'
+import { createAtomBlockMarkdownSpec, mergeAttributes, Node, nodePasteRule } from '@editorx/core'
 
 import { getEmbedUrlFromTwitchUrl, isValidTwitchUrl, TWITCH_REGEX_GLOBAL } from './utils.js'
 
@@ -87,7 +87,7 @@ type SetTwitchVideoOptions = {
   time?: string
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     twitch: {
       /**
@@ -102,13 +102,13 @@ declare module '@tiptap/core' {
 
 /**
  * This extension adds support for Twitch videos.
- * @see https://www.tiptap.dev/api/nodes/twitch
+ * @see https://editorx.dev/api/nodes/twitch
  *
  * @example
  * ```ts
- * import { useEditor, EditorContent } from '@tiptap/react'
- * import { StarterKit } from '@tiptap/starter-kit'
- * import { Twitch } from '@tiptap/extension-twitch'
+ * import { useEditor, EditorContent } from '@editorx/react'
+ * import { StarterKit } from '@editorx/starter-kit'
+ * import { Twitch } from '@editorx/extension-twitch'
  *
  * const editor = useEditor({
  *   extensions: [

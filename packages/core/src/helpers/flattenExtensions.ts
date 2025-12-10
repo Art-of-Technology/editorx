@@ -3,8 +3,8 @@ import { getExtensionField } from './getExtensionField.js'
 
 /**
  * Create a flattened array of extensions by traversing the `addExtensions` field.
- * @param extensions An array of Tiptap extensions
- * @returns A flattened array of Tiptap extensions
+ * @param extensions An array of EditorX extensions
+ * @returns A flattened array of EditorX extensions
  */
 export function flattenExtensions(extensions: Extensions): Extensions {
   return (

@@ -1,13 +1,13 @@
-import type { Extensions, JSONContent } from '@tiptap/core'
-import { getSchema } from '@tiptap/core'
-import { Node } from '@tiptap/pm/model'
+import type { Extensions, JSONContent } from '@editorx/core'
+import { getSchema } from '@editorx/core'
+import { Node } from '@editorx/pm/model'
 
 import { getHTMLFromFragment } from './getHTMLFromFragment.js'
 
 /**
  * Generates HTML from a ProseMirror JSON content object.
  * @param doc - The ProseMirror JSON content object.
- * @param extensions - The Tiptap extensions used to build the schema.
+ * @param extensions - The EditorX extensions used to build the schema.
  * @returns The generated HTML string.
  * @example
  * const doc = {
@@ -30,7 +30,7 @@ import { getHTMLFromFragment } from './getHTMLFromFragment.js'
 export function generateHTML(doc: JSONContent, extensions: Extensions): string {
   if (typeof window === 'undefined') {
     throw new Error(
-      'generateHTML can only be used in a browser environment\nIf you want to use this in a Node environment, use the `@tiptap/html/server` import instead.',
+      'generateHTML can only be used in a browser environment\nIf you want to use this in a Node environment, use the `@editorx/html/server` import instead.',
     )
   }
 

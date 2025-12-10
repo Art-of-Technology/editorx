@@ -1,6 +1,6 @@
-import { Extension } from '@tiptap/core'
-import type { Node, NodeType } from '@tiptap/pm/model'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
+import { Extension } from '@editorx/core'
+import type { Node, NodeType } from '@editorx/pm/model'
+import { Plugin, PluginKey } from '@editorx/pm/state'
 
 function nodeEqualsType({ types, node }: { types: NodeType | NodeType[]; node: Node | null | undefined }) {
   return (node && Array.isArray(types) && types.includes(node.type)) || node?.type === types
@@ -29,7 +29,7 @@ export interface TrailingNodeOptions {
 
 /**
  * This extension allows you to add an extra node at the end of the document.
- * @see https://www.tiptap.dev/api/extensions/trailing-node
+ * @see https://editorx.dev/api/extensions/trailing-node
  */
 export const TrailingNode = Extension.create<TrailingNodeOptions>({
   name: 'trailingNode',

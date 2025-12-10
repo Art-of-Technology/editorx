@@ -1,8 +1,8 @@
-import { deleteSelection as originalDeleteSelection } from '@tiptap/pm/commands'
+import { deleteSelection as originalDeleteSelection } from '@editorx/pm/commands'
 
 import type { RawCommands } from '../types.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     deleteSelection: {
       /**

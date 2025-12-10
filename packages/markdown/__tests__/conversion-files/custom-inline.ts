@@ -1,4 +1,4 @@
-import { createInlineMarkdownSpec, Node } from '@tiptap/core'
+import { createInlineMarkdownSpec, Node } from '@editorx/core'
 
 export const name = 'Custom Inline'
 

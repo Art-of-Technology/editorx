@@ -1,5 +1,5 @@
-import { Extension } from '@tiptap/core'
-import type { DecorationAttrs } from '@tiptap/pm/view'
+import { Extension } from '@editorx/core'
+import type { DecorationAttrs } from '@editorx/pm/view'
 import { defaultSelectionBuilder, yCursorPlugin } from '@tiptap/y-tiptap'
 
 type CollaborationCaretStorage = {
@@ -8,8 +8,8 @@ type CollaborationCaretStorage = {
 
 export interface CollaborationCaretOptions {
   /**
-   * The Hocuspocus provider instance. This can also be a TiptapCloudProvider instance.
-   * @type {HocuspocusProvider | TiptapCloudProvider}
+   * The Hocuspocus provider instance. This can also be a EditorXCloudProvider instance.
+   * @type {HocuspocusProvider | EditorXCloudProvider}
    * @example new HocuspocusProvider()
    */
   provider: any
@@ -55,12 +55,12 @@ export interface CollaborationCaretOptions {
   selectionRender(user: Record<string, any>): DecorationAttrs
 
   /**
-   * @deprecated The "onUpdate" option is deprecated. Please use `editor.storage.collaborationCaret.users` instead. Read more: https://tiptap.dev/api/extensions/collaboration-caret
+   * @deprecated The "onUpdate" option is deprecated. Please use `editor.storage.collaborationCaret.users` instead. Read more: https://editorx.dev/api/extensions/collaboration-caret
    */
   onUpdate: (users: { clientId: number; [key: string]: any }[]) => null
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     collaborationCaret: {
       /**
@@ -71,7 +71,7 @@ declare module '@tiptap/core' {
       /**
        * Update details of the current user
        *
-       * @deprecated The "user" command is deprecated. Please use "updateUser" instead. Read more: https://tiptap.dev/api/extensions/collaboration-caret
+       * @deprecated The "user" command is deprecated. Please use "updateUser" instead. Read more: https://editorx.dev/api/extensions/collaboration-caret
        */
       user: (attributes: Record<string, any>) => ReturnType
     }
@@ -95,7 +95,7 @@ const defaultOnUpdate = () => null
 
 /**
  * This extension allows you to add collaboration carets to your editor.
- * @see https://tiptap.dev/api/extensions/collaboration-caret
+ * @see https://editorx.dev/api/extensions/collaboration-caret
  */
 export const CollaborationCaret = Extension.create<CollaborationCaretOptions, CollaborationCaretStorage>({
   name: 'collaborationCaret',
@@ -132,7 +132,7 @@ export const CollaborationCaret = Extension.create<CollaborationCaretOptions, Co
   onCreate() {
     if (this.options.onUpdate !== defaultOnUpdate) {
       console.warn(
-        '[tiptap warn]: DEPRECATED: The "onUpdate" option is deprecated. Please use `editor.storage.collaborationCaret.users` instead. Read more: https://tiptap.dev/api/extensions/collaboration-caret',
+        '[editorx warn]: DEPRECATED: The "onUpdate" option is deprecated. Please use `editor.storage.collaborationCaret.users` instead. Read more: https://editorx.dev/api/extensions/collaboration-caret',
       )
     }
     if (!this.options.provider) {
@@ -156,7 +156,7 @@ export const CollaborationCaret = Extension.create<CollaborationCaretOptions, Co
         attributes =>
         ({ editor }) => {
           console.warn(
-            '[tiptap warn]: DEPRECATED: The "user" command is deprecated. Please use "updateUser" instead. Read more: https://tiptap.dev/api/extensions/collaboration-caret',
+            '[editorx warn]: DEPRECATED: The "user" command is deprecated. Please use "updateUser" instead. Read more: https://editorx.dev/api/extensions/collaboration-caret',
           )
 
           return editor.commands.updateUser(attributes)

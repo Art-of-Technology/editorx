@@ -1,5 +1,5 @@
-import type { ResizableNodeViewDirection } from '@tiptap/core'
-import { mergeAttributes, Node, nodeInputRule, ResizableNodeView } from '@tiptap/core'
+import type { ResizableNodeViewDirection } from '@editorx/core'
+import { mergeAttributes, Node, nodeInputRule, ResizableNodeView } from '@editorx/core'
 
 export interface ImageOptions {
   /**
@@ -48,7 +48,7 @@ export interface SetImageOptions {
   height?: number
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     image: {
       /**
@@ -57,7 +57,7 @@ declare module '@tiptap/core' {
        * @example
        * editor
        *   .commands
-       *   .setImage({ src: 'https://tiptap.dev/logo.png', alt: 'tiptap', title: 'tiptap logo' })
+       *   .setImage({ src: 'https://editorx.dev/logo.png', alt: 'editorx', title: 'editorx logo' })
        */
       setImage: (options: SetImageOptions) => ReturnType
     }
@@ -71,7 +71,7 @@ export const inputRegex = /(?:^|\s)(!\[(.+|:?)]\((\S+)(?:(?:\s+)["'](\S+)["'])?\
 
 /**
  * This extension allows you to insert images.
- * @see https://www.tiptap.dev/api/nodes/image
+ * @see https://www.editorx.dev/api/nodes/image
  */
 export const Image = Node.create<ImageOptions>({
   name: 'image',

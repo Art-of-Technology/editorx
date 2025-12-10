@@ -1,13 +1,13 @@
-import { Editor } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import HorizontalRule from '@tiptap/extension-horizontal-rule'
-import Image from '@tiptap/extension-image'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
+import { Editor } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import HorizontalRule from '@editorx/extension-horizontal-rule'
+import Image from '@editorx/extension-image'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
 import { describe, expect, it } from 'vitest'
 
 describe('extension-horizontal-rule', () => {
-  const editorElClass = 'tiptap'
+  const editorElClass = 'editorx'
   let editor: Editor | null = null
 
   const createEditorEl = () => {

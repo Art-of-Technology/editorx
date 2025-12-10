@@ -1,7 +1,7 @@
 import './styles.scss'
 
-import { EditorProvider } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { EditorProvider } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React from 'react'
 
 import DraggableItem from './DraggableItem.js'

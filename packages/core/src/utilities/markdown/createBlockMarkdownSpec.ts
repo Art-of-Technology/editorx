@@ -12,7 +12,7 @@ import {
 } from './attributeUtils.js'
 
 export interface BlockMarkdownSpecOptions {
-  /** The Tiptap node name this spec is for */
+  /** The EditorX node name this spec is for */
   nodeName: string
   /** The markdown syntax name (defaults to nodeName if not provided) */
   name?: string

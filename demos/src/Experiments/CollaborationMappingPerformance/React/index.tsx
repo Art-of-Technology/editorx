@@ -1,15 +1,15 @@
 import './styles.scss'
 
-import Collaboration from '@tiptap/extension-collaboration'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { Placeholder } from '@tiptap/extensions'
-import type { Node } from '@tiptap/pm/model'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import { Decoration, DecorationSet } from '@tiptap/pm/view'
-import type { MappablePosition } from '@tiptap/react'
-import { EditorContent, Extension, useEditor } from '@tiptap/react'
+import Collaboration from '@editorx/extension-collaboration'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { Placeholder } from '@editorx/extensions'
+import type { Node } from '@editorx/pm/model'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import { Decoration, DecorationSet } from '@editorx/pm/view'
+import type { MappablePosition } from '@editorx/react'
+import { EditorContent, Extension, useEditor } from '@editorx/react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { WebrtcProvider } from 'y-webrtc'
 import * as Y from 'yjs'
@@ -192,7 +192,7 @@ const DecorationsExtension = Extension.create({
 const ydoc = new Y.Doc()
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
-const provider = new WebrtcProvider('tiptap-collab-mapping-perf-experiment', ydoc)
+const provider = new WebrtcProvider('editorx-collab-mapping-perf-experiment', ydoc)
 
 /**
  * Performance logging entry.

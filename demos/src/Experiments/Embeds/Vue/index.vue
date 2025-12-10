@@ -10,8 +10,8 @@
 </template>
 
 <script>
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 import Iframe from './iframe.ts'
 
@@ -54,7 +54,7 @@ export default {
 
 <style lang="scss">
 @use 'sass:math';
-.tiptap {
+.editorx {
   > * + * {
     margin-top: 0.75em;
   }

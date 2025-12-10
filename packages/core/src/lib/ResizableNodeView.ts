@@ -1,5 +1,5 @@
-import type { Node as PMNode } from '@tiptap/pm/model'
-import type { Decoration, DecorationSource, NodeView } from '@tiptap/pm/view'
+import type { Node as PMNode } from '@editorx/pm/model'
+import type { Decoration, DecorationSource, NodeView } from '@editorx/pm/view'
 
 import type { Editor } from '../Editor.js'
 
@@ -76,7 +76,7 @@ export type ResizableNodeViewOptions = {
   node: PMNode
 
   /**
-   * The Tiptap editor instance
+   * The EditorX editor instance
    */
   editor: Editor
 
@@ -228,7 +228,7 @@ export type ResizableNodeViewOptions = {
      *   const handle = document.createElement('div')
      *   handle.dataset.resizeHandle = direction
      *   handle.style.position = 'absolute'
-     *   handle.className = 'tiptap-custom-handle'
+     *   handle.className = 'editorx-custom-handle'
      *
      *   const isTop = direction.includes('top')
      *   const isBottom = direction.includes('bottom')
@@ -262,13 +262,13 @@ export type ResizableNodeViewOptions = {
 /**
  * A NodeView implementation that adds resize handles to any DOM element.
  *
- * This class creates a resizable node view for Tiptap/ProseMirror editors.
+ * This class creates a resizable node view for EditorX/ProseMirror editors.
  * It wraps your element with resize handles and manages the resize interaction,
  * including aspect ratio preservation, min/max constraints, and keyboard modifiers.
  *
  * @example
  * ```ts
- * // Basic usage in a Tiptap extension
+ * // Basic usage in an EditorX extension
  * addNodeView() {
  *   return ({ node, getPos }) => {
  *     const img = document.createElement('img')
@@ -299,7 +299,7 @@ export class ResizableNodeView {
   /** The ProseMirror node instance */
   node: PMNode
 
-  /** The Tiptap editor instance */
+  /** The EditorX editor instance */
   editor: Editor
 
   /** The DOM element being made resizable */

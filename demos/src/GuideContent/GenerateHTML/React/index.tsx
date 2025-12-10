@@ -1,11 +1,11 @@
-import Bold from '@tiptap/extension-bold'
+import Bold from '@editorx/extension-bold'
 // Option 2: Browser-only (lightweight)
-// import { generateHTML } from '@tiptap/core'
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
+// import { generateHTML } from '@editorx/core'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
 // Option 1: Browser + server-side
-import { generateHTML } from '@tiptap/html'
+import { generateHTML } from '@editorx/html'
 import React, { useMemo } from 'react'
 
 const json = {

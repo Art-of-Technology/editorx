@@ -1,13 +1,13 @@
 import './styles.scss'
 
 import { TiptapTransformer } from '@hocuspocus/transformer'
-import Collaboration from '@tiptap/extension-collaboration'
-import Document from '@tiptap/extension-document'
-import Heading from '@tiptap/extension-heading'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import UniqueID from '@tiptap/extension-unique-id'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Collaboration from '@editorx/extension-collaboration'
+import Document from '@editorx/extension-document'
+import Heading from '@editorx/extension-heading'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import UniqueID from '@editorx/extension-unique-id'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 const doc = TiptapTransformer.toYdoc({

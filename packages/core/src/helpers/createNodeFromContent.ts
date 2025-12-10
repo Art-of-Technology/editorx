@@ -1,5 +1,5 @@
-import type { ParseOptions } from '@tiptap/pm/model'
-import { DOMParser, Fragment, Node as ProseMirrorNode, Schema } from '@tiptap/pm/model'
+import type { ParseOptions } from '@editorx/pm/model'
+import { DOMParser, Fragment, Node as ProseMirrorNode, Schema } from '@editorx/pm/model'
 
 import type { Content } from '../types.js'
 import { elementFromString } from '../utilities/elementFromString.js'
@@ -52,10 +52,10 @@ export function createNodeFromContent(
       return node
     } catch (error) {
       if (options.errorOnInvalidContent) {
-        throw new Error('[tiptap error]: Invalid JSON content', { cause: error as Error })
+        throw new Error('[editorx error]: Invalid JSON content', { cause: error as Error })
       }
 
-      console.warn('[tiptap warn]: Invalid content.', 'Passed value:', content, 'Error:', error)
+      console.warn('[editorx warn]: Invalid content.', 'Passed value:', content, 'Error:', error)
 
       return createNodeFromContent('', schema, options)
     }
@@ -74,7 +74,7 @@ export function createNodeFromContent(
         // Prosemirror's schemas are executed such that: the last to execute, matches last
         // This means that we can add a catch-all node at the end of the schema to catch any content that we don't know how to handle
         nodes: schema.spec.nodes.append({
-          __tiptap__private__unknown__catch__all__node: {
+          __editorx__private__unknown__catch__all__node: {
             content: 'inline*',
             group: 'block',
             parseDOM: [
@@ -100,7 +100,7 @@ export function createNodeFromContent(
       }
 
       if (options.errorOnInvalidContent && hasInvalidContent) {
-        throw new Error('[tiptap error]: Invalid HTML content', {
+        throw new Error('[editorx error]: Invalid HTML content', {
           cause: new Error(`Invalid element found: ${invalidContent}`),
         })
       }

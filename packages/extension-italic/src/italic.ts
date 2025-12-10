@@ -1,4 +1,4 @@
-import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@tiptap/core'
+import { Mark, markInputRule, markPasteRule, mergeAttributes } from '@editorx/core'
 
 export interface ItalicOptions {
   /**
@@ -9,7 +9,7 @@ export interface ItalicOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     italic: {
       /**
@@ -53,7 +53,7 @@ export const underscorePasteRegex = /(?:^|\s)(_(?!\s+_)((?:[^_]+))_(?!\s+_))/g
 
 /**
  * This extension allows you to create italic text.
- * @see https://www.tiptap.dev/api/marks/italic
+ * @see https://editorx.dev/api/marks/italic
  */
 export const Italic = Mark.create<ItalicOptions>({
   name: 'italic',

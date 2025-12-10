@@ -1,11 +1,11 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import { TableKit } from '@tiptap/extension-table'
-import Text from '@tiptap/extension-text'
-import { Gapcursor } from '@tiptap/extensions'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import { TableKit } from '@editorx/extension-table'
+import Text from '@editorx/extension-text'
+import { Gapcursor } from '@editorx/extensions'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 export default () => {

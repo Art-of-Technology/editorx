@@ -3,16 +3,16 @@
     <div class="control-group">
       <div class="button-group"><button @click="countUp">INC</button> = {{ count }}</div>
     </div>
-    <TiptapComponent :count="count" />
+    <EditorXComponent :count="count" />
   </div>
 </template>
 
 <script>
-import TiptapComponent from './TiptapComponent.vue'
+import EditorXComponent from './EditorXComponent.vue'
 
 export default {
   components: {
-    TiptapComponent,
+    EditorXComponent,
   },
 
   data() {
@@ -31,7 +31,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

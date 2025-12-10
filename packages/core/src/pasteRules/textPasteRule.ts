@@ -4,7 +4,7 @@ import { PasteRule } from '../PasteRule.js'
 /**
  * Build an paste rule that replaces text when the
  * matched text is pasted into it.
- * @see https://tiptap.dev/docs/editor/extensions/custom-extensions/extend-existing#paste-rules
+ * @see https://editorx.dev/docs/editor/extensions/custom-extensions/extend-existing#paste-rules
  */
 export function textPasteRule(config: { find: PasteRuleFinder; replace: string }) {
   return new PasteRule({

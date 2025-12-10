@@ -5,7 +5,7 @@ context('/src/Extensions/CollaborationWithMenus/React/', () => {
   })
 
   it('should have a working tiptap instance', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       // eslint-disable-next-line
       expect(editor).to.not.be.null
     })
@@ -13,7 +13,7 @@ context('/src/Extensions/CollaborationWithMenus/React/', () => {
 
   it('should have menu plugins initiated', () => {
     cy.wait(700)
-    cy.get('.tiptap').then(async ([{ editor }]) => {
+    cy.get('.editorx').then(async ([{ editor }]) => {
       const bubbleMenuPlugin = editor.view.state.plugins.find(plugin => plugin.spec.key?.key === 'bubbleMenu$')
       const floatingMenuPlugin = editor.view.state.plugins.find(plugin => plugin.spec.key?.key === 'floatingMenu$')
       const hasBothMenuPluginsLoaded = !!bubbleMenuPlugin && !!floatingMenuPlugin
@@ -23,7 +23,7 @@ context('/src/Extensions/CollaborationWithMenus/React/', () => {
   })
 
   it('should have a ydoc', () => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       /**
        * @type {import('yjs').Doc}
        */

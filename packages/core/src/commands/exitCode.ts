@@ -1,8 +1,8 @@
-import { exitCode as originalExitCode } from '@tiptap/pm/commands'
+import { exitCode as originalExitCode } from '@editorx/pm/commands'
 
 import type { RawCommands } from '../types.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     exitCode: {
       /**

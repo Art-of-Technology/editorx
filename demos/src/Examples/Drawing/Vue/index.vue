@@ -3,9 +3,9 @@
 </template>
 
 <script>
-import Document from '@tiptap/extension-document'
-import Text from '@tiptap/extension-text'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import Document from '@editorx/extension-document'
+import Text from '@editorx/extension-text'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 import Paper from './Paper.js'
 

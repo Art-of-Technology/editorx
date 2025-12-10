@@ -1,0 +1,51 @@
+{
+  "name": "@editorx/extension-ai",
+  "description": "AI capabilities for EditorX - autocomplete, content analysis, and generation",
+  "version": "1.0.0",
+  "homepage": "https://editorx.dev",
+  "keywords": [
+    "editorx",
+    "editorx extension",
+    "ai",
+    "autocomplete",
+    "openai",
+    "llm"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": {
+        "import": "./dist/index.d.ts",
+        "require": "./dist/index.d.cts"
+      },
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "src",
+    "dist"
+  ],
+  "devDependencies": {
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
+    "@editorx/suggestion": "workspace:^"
+  },
+  "peerDependencies": {
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/editorx",
+    "directory": "packages/extension-ai"
+  },
+  "scripts": {
+    "build": "tsup",
+    "lint": "prettier ./src/ --check && eslint --cache --quiet --no-error-on-unmatched-pattern ./src/"
+  }
+}

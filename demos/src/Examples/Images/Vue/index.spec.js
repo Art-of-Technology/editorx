@@ -5,14 +5,14 @@ context('/src/Examples/Images/Vue/', () => {
 
   // TODO: Write tests
   it('finds image elements inside editor', () => {
-    cy.get('.tiptap img').should('have.length', 2)
+    cy.get('.editorx img').should('have.length', 2)
   })
 
   it('allows removing images', () => {
-    cy.get('.tiptap img').should('have.length', 2)
-    cy.get('.tiptap img').first().trigger('mousedown', { which: 1 })
-    cy.get('.tiptap').type('{backspace}')
-    cy.get('.tiptap img').should('have.length', 1)
+    cy.get('.editorx img').should('have.length', 2)
+    cy.get('.editorx img').first().trigger('mousedown', { which: 1 })
+    cy.get('.editorx').type('{backspace}')
+    cy.get('.editorx img').should('have.length', 1)
   })
 
   it('allows images to be added via URL', () => {
@@ -22,7 +22,7 @@ context('/src/Examples/Images/Vue/', () => {
       cy.wait(1000)
       cy.get('button').contains('Add image from URL').click({ force: false })
       cy.wait(1000)
-      cy.get('.tiptap img').should('have.length', 3)
+      cy.get('.editorx img').should('have.length', 3)
     })
   })
 })

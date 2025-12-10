@@ -1,6 +1,6 @@
 import '../text-style/index.js'
 
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 export type ColorOptions = {
   /**
@@ -11,7 +11,7 @@ export type ColorOptions = {
   types: string[]
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     color: {
       /**
@@ -31,7 +31,7 @@ declare module '@tiptap/core' {
 }
 
 // @ts-ignore because the module is not found during dts build
-declare module '@tiptap/extension-text-style' {
+declare module '@editorx/extension-text-style' {
   interface TextStyleAttributes {
     color?: string | null
   }
@@ -39,7 +39,7 @@ declare module '@tiptap/extension-text-style' {
 
 /**
  * This extension allows you to color your text.
- * @see https://tiptap.dev/api/extensions/color
+ * @see https://editorx.dev/api/extensions/color
  */
 export const Color = Extension.create<ColorOptions>({
   name: 'color',

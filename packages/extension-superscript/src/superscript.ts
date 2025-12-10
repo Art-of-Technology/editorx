@@ -1,5 +1,5 @@
-import { Mark, mergeAttributes } from '@tiptap/core'
-import type { StyleParseRule } from '@tiptap/pm/model'
+import { Mark, mergeAttributes } from '@editorx/core'
+import type { StyleParseRule } from '@editorx/pm/model'
 
 export interface SuperscriptExtensionOptions {
   /**
@@ -10,7 +10,7 @@ export interface SuperscriptExtensionOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     superscript: {
       /**
@@ -34,7 +34,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create superscript text.
- * @see https://www.tiptap.dev/api/marks/superscript
+ * @see https://editorx.dev/api/marks/superscript
  */
 export const Superscript = Mark.create<SuperscriptExtensionOptions>({
   name: 'superscript',

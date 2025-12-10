@@ -1,6 +1,6 @@
-import { Extension } from '@tiptap/core'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
-import type { EditorView } from '@tiptap/pm/view'
+import { Extension } from '@editorx/core'
+import { Plugin, PluginKey } from '@editorx/pm/state'
+import type { EditorView } from '@editorx/pm/view'
 import { redo, undo, ySyncPlugin, yUndoPlugin, yUndoPluginKey, yXmlFragmentToProsemirrorJSON } from '@tiptap/y-tiptap'
 import type { Doc, UndoManager, XmlFragment } from 'yjs'
 
@@ -17,7 +17,7 @@ export interface CollaborationStorage {
   isDisabled: boolean
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     collaboration: {
       /**
@@ -65,7 +65,7 @@ export interface CollaborationOptions {
   provider?: any | null
 
   /**
-   * Fired when the content from Yjs is initially rendered to Tiptap.
+   * Fired when the content from Yjs is initially rendered to EditorX.
    */
   onFirstRender?: () => void
 
@@ -82,7 +82,7 @@ export interface CollaborationOptions {
 
 /**
  * This extension allows you to collaborate with others in real-time.
- * @see https://tiptap.dev/api/extensions/collaboration
+ * @see https://editorx.dev/api/extensions/collaboration
  */
 export const Collaboration = Extension.create<CollaborationOptions, CollaborationStorage>({
   name: 'collaboration',
@@ -107,7 +107,7 @@ export const Collaboration = Extension.create<CollaborationOptions, Collaboratio
   onCreate() {
     if (this.editor.extensionManager.extensions.find(extension => extension.name === 'undoRedo')) {
       console.warn(
-        '[tiptap warn]: "@tiptap/extension-collaboration" comes with its own history support and is not compatible with "@tiptap/extension-undo-redo".',
+        '[editorx warn]: "@editorx/extension-collaboration" comes with its own history support and is not compatible with "@editorx/extension-undo-redo".',
       )
     }
   },

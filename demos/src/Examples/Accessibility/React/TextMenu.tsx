@@ -1,7 +1,7 @@
-import { Selection } from '@tiptap/pm/state'
-import type { Editor } from '@tiptap/react'
-import { useEditorState } from '@tiptap/react'
-import { BubbleMenu } from '@tiptap/react/menus'
+import { Selection } from '@editorx/pm/state'
+import type { Editor } from '@editorx/react'
+import { useEditorState } from '@editorx/react'
+import { BubbleMenu } from '@editorx/react/menus'
 import React, { useRef } from 'react'
 
 import { useMenubarNav } from './useMenubarNav.js'

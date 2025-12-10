@@ -1,6 +1,6 @@
 import '../types.js'
 
-import { mergeAttributes, Node } from '@tiptap/core'
+import { mergeAttributes, Node } from '@editorx/core'
 
 export interface TableHeaderOptions {
   /**
@@ -13,7 +13,7 @@ export interface TableHeaderOptions {
 
 /**
  * This extension allows you to create table headers.
- * @see https://www.tiptap.dev/api/nodes/table-header
+ * @see https://editorx.dev/api/nodes/table-header
  */
 export const TableHeader = Node.create<TableHeaderOptions>({
   name: 'tableHeader',

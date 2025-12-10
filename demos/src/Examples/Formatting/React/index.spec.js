@@ -4,16 +4,16 @@ context('/src/Examples/Formatting/React/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').type('{selectall}{backspace}')
+    cy.get('.editorx').type('{selectall}{backspace}')
   })
 
   const marks = [{ label: 'Highlight', mark: 'mark' }]
 
   marks.forEach(m => {
     it(`sets ${m.label}`, () => {
-      cy.get('.tiptap').type('Hello world.{selectall}')
+      cy.get('.editorx').type('Hello world.{selectall}')
       cy.get('button').contains(m.label).click()
-      cy.get('.tiptap mark').should('exist')
+      cy.get('.editorx mark').should('exist')
     })
   })
 
@@ -26,10 +26,10 @@ context('/src/Examples/Formatting/React/', () => {
 
   alignments.forEach(a => {
     it(`sets ${a.label}`, () => {
-      cy.get('.tiptap').type('Hello world.{selectall}')
+      cy.get('.editorx').type('Hello world.{selectall}')
       cy.get('button').contains(a.label).click()
       if (a.alignment !== 'left') {
-        cy.get('.tiptap p').should('have.css', 'text-align', a.alignment)
+        cy.get('.editorx p').should('have.css', 'text-align', a.alignment)
       }
     })
   })

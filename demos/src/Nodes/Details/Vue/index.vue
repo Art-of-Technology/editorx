@@ -15,10 +15,10 @@
 </template>
 
 <script>
-import { Details, DetailsContent, DetailsSummary } from '@tiptap/extension-details'
-import { Placeholder } from '@tiptap/extensions'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
+import { Details, DetailsContent, DetailsSummary } from '@editorx/extension-details'
+import { Placeholder } from '@editorx/extensions'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
 
 export default {
   components: {
@@ -81,7 +81,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

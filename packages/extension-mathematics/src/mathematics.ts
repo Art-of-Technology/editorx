@@ -1,19 +1,19 @@
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 import { BlockMath, InlineMath } from './extensions/index.js'
 import type { MathematicsOptions } from './types.js'
 
 /**
- * Mathematics extension for Tiptap that provides both inline and block math support using KaTeX.
+ * Mathematics extension for EditorX that provides both inline and block math support using KaTeX.
  * This extension combines the InlineMath and BlockMath extensions to provide a complete
  * mathematical expression solution for rich text editing. It supports LaTeX syntax,
  * custom rendering options, and interactive math nodes.
  *
  * @example
  * ```typescript
- * import { Editor } from '@tiptap/core'
- * import { Mathematics } from '@tiptap/extension-mathematics'
- * import { migrateMathStrings } from '@tiptap/extension-mathematics/utils'
+ * import { Editor } from '@editorx/core'
+ * import { Mathematics } from '@editorx/extension-mathematics'
+ * import { migrateMathStrings } from '@editorx/extension-mathematics/utils'
  *
  * const editor = new Editor({
  *   extensions: [

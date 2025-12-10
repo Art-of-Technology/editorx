@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-list-keymap",
-  "description": "list keymap extension for tiptap",
+  "name": "@editorx/extension-list-keymap",
+  "description": "list keymap extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,14 +31,14 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/extension-list": "workspace:^"
+    "@editorx/extension-list": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/extension-list": "workspace:^"
+    "@editorx/extension-list": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-list-keymap"
   },
   "scripts": {

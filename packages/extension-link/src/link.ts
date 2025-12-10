@@ -1,6 +1,6 @@
-import type { PasteRuleMatch } from '@tiptap/core'
-import { Mark, markPasteRule, mergeAttributes } from '@tiptap/core'
-import type { Plugin } from '@tiptap/pm/state'
+import type { PasteRuleMatch } from '@editorx/core'
+import { Mark, markPasteRule, mergeAttributes } from '@editorx/core'
+import type { Plugin } from '@editorx/pm/state'
 import { find, registerCustomProtocol, reset } from 'linkifyjs'
 
 import { autolink } from './helpers/autolink.js'
@@ -128,13 +128,13 @@ export interface LinkOptions {
   shouldAutoLink: (url: string) => boolean
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     link: {
       /**
        * Set a link mark
        * @param attributes The link attributes
-       * @example editor.commands.setLink({ href: 'https://tiptap.dev' })
+       * @example editor.commands.setLink({ href: 'https://editorx.dev' })
        */
       setLink: (attributes: {
         href: string
@@ -145,7 +145,7 @@ declare module '@tiptap/core' {
       /**
        * Toggle a link mark
        * @param attributes The link attributes
-       * @example editor.commands.toggleLink({ href: 'https://tiptap.dev' })
+       * @example editor.commands.toggleLink({ href: 'https://editorx.dev' })
        */
       toggleLink: (attributes?: {
         href: string
@@ -189,7 +189,7 @@ export function isAllowedUri(uri: string | undefined, protocols?: LinkOptions['p
 
 /**
  * This extension allows you to create links.
- * @see https://www.tiptap.dev/api/marks/link
+ * @see https://www.editorx.dev/api/marks/link
  */
 export const Link = Mark.create<LinkOptions>({
   name: 'link',

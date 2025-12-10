@@ -1,5 +1,5 @@
-import type { Content, MarkdownToken } from '@tiptap/core'
-import type { Fragment, Node } from '@tiptap/pm/model'
+import type { Content, MarkdownToken } from '@editorx/core'
+import type { Fragment, Node } from '@editorx/pm/model'
 
 import type { ContentType } from './types.js'
 

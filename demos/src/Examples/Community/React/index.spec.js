@@ -7,17 +7,17 @@ context('/src/Examples/Community/React/', () => {
     // check if count text is "44 / 280 characters"
     cy.get('.character-count').should('contain', '44 / 280 characters')
 
-    // type in .tiptap
-    cy.get('.tiptap').type(' Hello World')
+    // type in .editorx
+    cy.get('.editorx').type(' Hello World')
     cy.get('.character-count').should('contain', '56 / 280 characters')
 
-    // remove content from .tiptap and enter text
-    cy.get('.tiptap').type('{selectall}{backspace}Hello World')
+    // remove content from .editorx and enter text
+    cy.get('.editorx').type('{selectall}{backspace}Hello World')
     cy.get('.character-count').should('contain', '11 / 280 characters')
   })
 
   it('should mention a user', () => {
-    cy.get('.tiptap').type('{selectall}{backspace}@')
+    cy.get('.editorx').type('{selectall}{backspace}@')
 
     // check if the mention autocomplete is visible
     cy.get('.dropdown-menu').should('be.visible')
@@ -31,7 +31,7 @@ context('/src/Examples/Community/React/', () => {
         $el.click()
 
         // check if the user is mentioned
-        cy.get('.tiptap').should('have.text', `@${name} `)
+        cy.get('.editorx').should('have.text', `@${name} `)
         cy.get('.character-count').should('contain', '2 / 280 characters')
       })
   })

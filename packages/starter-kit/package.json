@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/starter-kit",
-  "description": "starter kit for tiptap",
+  "name": "@editorx/starter-kit",
+  "description": "starter kit for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap starter kit"
+    "editorx",
+    "editorx starter kit"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "exports": {
     ".": {
@@ -31,34 +31,34 @@
     "dist"
   ],
   "dependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/extension-blockquote": "workspace:^",
-    "@tiptap/extension-bold": "workspace:^",
-    "@tiptap/extension-bullet-list": "workspace:^",
-    "@tiptap/extension-code": "workspace:^",
-    "@tiptap/extension-code-block": "workspace:^",
-    "@tiptap/extension-document": "workspace:^",
-    "@tiptap/extension-dropcursor": "workspace:^",
-    "@tiptap/extension-gapcursor": "workspace:^",
-    "@tiptap/extension-hard-break": "workspace:^",
-    "@tiptap/extension-heading": "workspace:^",
-    "@tiptap/extension-horizontal-rule": "workspace:^",
-    "@tiptap/extension-italic": "workspace:^",
-    "@tiptap/extension-link": "workspace:^",
-    "@tiptap/extension-list": "workspace:^",
-    "@tiptap/extension-list-item": "workspace:^",
-    "@tiptap/extension-list-keymap": "workspace:^",
-    "@tiptap/extension-ordered-list": "workspace:^",
-    "@tiptap/extension-paragraph": "workspace:^",
-    "@tiptap/extension-strike": "workspace:^",
-    "@tiptap/extension-text": "workspace:^",
-    "@tiptap/extension-underline": "workspace:^",
-    "@tiptap/extensions": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/extension-blockquote": "workspace:^",
+    "@editorx/extension-bold": "workspace:^",
+    "@editorx/extension-bullet-list": "workspace:^",
+    "@editorx/extension-code": "workspace:^",
+    "@editorx/extension-code-block": "workspace:^",
+    "@editorx/extension-document": "workspace:^",
+    "@editorx/extension-dropcursor": "workspace:^",
+    "@editorx/extension-gapcursor": "workspace:^",
+    "@editorx/extension-hard-break": "workspace:^",
+    "@editorx/extension-heading": "workspace:^",
+    "@editorx/extension-horizontal-rule": "workspace:^",
+    "@editorx/extension-italic": "workspace:^",
+    "@editorx/extension-link": "workspace:^",
+    "@editorx/extension-list": "workspace:^",
+    "@editorx/extension-list-item": "workspace:^",
+    "@editorx/extension-list-keymap": "workspace:^",
+    "@editorx/extension-ordered-list": "workspace:^",
+    "@editorx/extension-paragraph": "workspace:^",
+    "@editorx/extension-strike": "workspace:^",
+    "@editorx/extension-text": "workspace:^",
+    "@editorx/extension-underline": "workspace:^",
+    "@editorx/extensions": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/starter-kit"
   },
   "scripts": {

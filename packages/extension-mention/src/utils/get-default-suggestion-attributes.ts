@@ -1,6 +1,6 @@
-import type { Editor } from '@tiptap/core'
-import { PluginKey } from '@tiptap/pm/state'
-import type { SuggestionOptions } from '@tiptap/suggestion'
+import type { Editor } from '@editorx/core'
+import { PluginKey } from '@editorx/pm/state'
+import type { SuggestionOptions } from '@editorx/suggestion'
 
 /**
  * Arguments for the `getSuggestionOptions` function
@@ -8,7 +8,7 @@ import type { SuggestionOptions } from '@tiptap/suggestion'
  */
 export interface GetSuggestionOptionsOptions {
   /**
-   * The Tiptap editor instance.
+   * The EditorX editor instance.
    */
   editor: Editor
   /**
@@ -38,7 +38,7 @@ export interface GetSuggestionOptionsOptions {
  * @returns
  */
 export function getSuggestionOptions({
-  editor: tiptapEditor,
+  editor: editorxEditor,
   overrideSuggestionOptions,
   extensionName,
   char = '@',
@@ -46,7 +46,7 @@ export function getSuggestionOptions({
   const pluginKey = new PluginKey()
 
   return {
-    editor: tiptapEditor,
+    editor: editorxEditor,
     char,
     pluginKey,
     command: ({ editor, range, props }: { editor: any; range: any; props: any }) => {

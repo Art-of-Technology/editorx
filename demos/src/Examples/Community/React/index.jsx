@@ -1,11 +1,11 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Mention from '@tiptap/extension-mention'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { CharacterCount } from '@tiptap/extensions'
-import { EditorContent, useEditor, useEditorState } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Mention from '@editorx/extension-mention'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { CharacterCount } from '@editorx/extensions'
+import { EditorContent, useEditor, useEditorState } from '@editorx/react'
 import React from 'react'
 
 import suggestion from './suggestion.js'

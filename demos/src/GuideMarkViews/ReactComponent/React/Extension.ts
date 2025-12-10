@@ -1,5 +1,5 @@
-import { Mark } from '@tiptap/core'
-import { ReactMarkViewRenderer } from '@tiptap/react'
+import { Mark } from '@editorx/core'
+import { ReactMarkViewRenderer } from '@editorx/react'
 
 import Component from './Component.js'
 

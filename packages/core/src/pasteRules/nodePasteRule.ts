@@ -1,4 +1,4 @@
-import type { NodeType } from '@tiptap/pm/model'
+import type { NodeType } from '@editorx/pm/model'
 
 import type { PasteRuleFinder } from '../PasteRule.js'
 import { PasteRule } from '../PasteRule.js'
@@ -8,7 +8,7 @@ import { callOrReturn } from '../utilities/index.js'
 /**
  * Build an paste rule that adds a node when the
  * matched text is pasted into it.
- * @see https://tiptap.dev/docs/editor/api/paste-rules
+ * @see https://editorx.dev/docs/editor/api/paste-rules
  */
 export function nodePasteRule(config: {
   find: PasteRuleFinder

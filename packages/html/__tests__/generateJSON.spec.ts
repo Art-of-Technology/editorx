@@ -1,8 +1,8 @@
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import TextAlign from '@tiptap/extension-text-align'
-import { generateJSON } from '@tiptap/html'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import TextAlign from '@editorx/extension-text-align'
+import { generateJSON } from '@editorx/html'
 import { describe, expect, it } from 'vitest'
 
 describe('generateJSON', () => {

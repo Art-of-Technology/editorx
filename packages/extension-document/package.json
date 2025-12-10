@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-document",
-  "description": "document extension for tiptap",
+  "name": "@editorx/extension-document",
+  "description": "document extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,14 +31,14 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/core": "workspace:^"
+    "@editorx/core": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/core": "workspace:^"
+    "@editorx/core": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-document"
   },
   "scripts": {

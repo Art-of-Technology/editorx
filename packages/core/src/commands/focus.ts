@@ -4,7 +4,7 @@ import type { FocusPosition, RawCommands } from '../types.js'
 import { isAndroid } from '../utilities/isAndroid.js'
 import { isiOS } from '../utilities/isiOS.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     focus: {
       /**
@@ -48,7 +48,7 @@ export const focus: RawCommands['focus'] =
       }
 
       // For React we have to focus asynchronously. Otherwise wild things happen.
-      // see: https://github.com/ueberdosis/tiptap/issues/1520
+      // see: https://github.com/ueberdosis/editorx/issues/1520
       requestAnimationFrame(() => {
         if (!editor.isDestroyed) {
           view.focus()

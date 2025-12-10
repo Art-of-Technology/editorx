@@ -1,6 +1,6 @@
-/** @jsxImportSource @tiptap/core */
-import { mergeAttributes } from '@tiptap/core'
-import { Paragraph as BaseParagraph } from '@tiptap/extension-paragraph'
+/** @jsxImportSource @editorx/core */
+import { mergeAttributes } from '@editorx/core'
+import { Paragraph as BaseParagraph } from '@editorx/extension-paragraph'
 
 export const Paragraph = BaseParagraph.extend({
   renderHTML({ HTMLAttributes }) {

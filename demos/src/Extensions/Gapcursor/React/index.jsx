@@ -1,11 +1,11 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Image from '@tiptap/extension-image'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { Gapcursor } from '@tiptap/extensions'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Image from '@editorx/extension-image'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { Gapcursor } from '@editorx/extensions'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 export default () => {

@@ -1,8 +1,8 @@
-import { liftEmptyBlock as originalLiftEmptyBlock } from '@tiptap/pm/commands'
+import { liftEmptyBlock as originalLiftEmptyBlock } from '@editorx/pm/commands'
 
 import type { RawCommands } from '../types.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     liftEmptyBlock: {
       /**

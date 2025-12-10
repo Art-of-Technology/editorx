@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/rebrand/rebrand-packages.js:*)",
+      "Bash(node scripts/rebrand/rebrand-tsconfig.js:*)",
+      "Bash(node scripts/rebrand/rebrand-imports.js:*)",
+      "Bash(powershell -Command \"Get-ChildItem -Recurse -Include *.ts,*.tsx,*.js,*.jsx,*.vue -Exclude node_modules,dist | ForEach-Object { (Get-Content $_FullName -Raw) -replace ''@editorx/y-tiptap'', ''@tiptap/y-tiptap'' | Set-Content $_FullName -NoNewline }\")",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm run build)",
+      "Bash(pnpm run build:*)",
+      "Bash(node scripts/rebrand/rebrand-remaining.js:*)",
+      "Bash(node scripts/rebrand/rebrand-final.js:*)",
+      "Bash(node scripts/rebrand/rebrand-final2.js:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

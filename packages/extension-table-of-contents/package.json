@@ -1,20 +1,20 @@
 {
-  "name": "@tiptap/extension-table-of-contents",
-  "description": "table of contents extension for Tiptap",
+  "name": "@editorx/extension-table-of-contents",
+  "description": "table of contents extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev/docs/editor/extensions/functionality/table-of-contents",
+  "homepage": "https://editorx.dev/docs/editor/extensions/functionality/table-of-contents",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "SEE LICENSE IN LICENSE.md",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-table-of-contents"
   },
   "type": "module",
@@ -39,13 +39,13 @@
     "uuid": "^10.0.0"
   },
   "devDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "@types/uuid": "^10.0.0"
   },
   "peerDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "scripts": {
     "build": "tsup",

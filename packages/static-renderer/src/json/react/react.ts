@@ -1,10 +1,10 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
-import type { MarkType, NodeType } from '@tiptap/core'
+import type { MarkType, NodeType } from '@editorx/core'
 import React from 'react'
 
-import type { TiptapStaticRendererOptions } from '../renderer.js'
-import { TiptapStaticRenderer } from '../renderer.js'
+import type { EditorXStaticRendererOptions } from '../renderer.js'
+import { EditorXStaticRenderer } from '../renderer.js'
 
 export function renderJSONContentToReactElement<
   /**
@@ -19,10 +19,10 @@ export function renderJSONContentToReactElement<
     marks?: readonly TMarkType[]
     type: string | { name: string }
   } = NodeType,
->(options: TiptapStaticRendererOptions<React.ReactNode, TMarkType, TNodeType>) {
+>(options: EditorXStaticRendererOptions<React.ReactNode, TMarkType, TNodeType>) {
   let key = 0
 
-  return TiptapStaticRenderer<React.ReactNode, TMarkType, TNodeType>(({ component, props: { children, ...props } }) => {
+  return EditorXStaticRenderer<React.ReactNode, TMarkType, TNodeType>(({ component, props: { children, ...props } }) => {
     return React.createElement(
       component as React.FC<typeof props>,
       // eslint-disable-next-line no-plusplus

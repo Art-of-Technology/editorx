@@ -1,5 +1,5 @@
-import type { Node as ProseMirrorNode, NodeType } from '@tiptap/pm/model'
-import { canJoin, findWrapping } from '@tiptap/pm/transform'
+import type { Node as ProseMirrorNode, NodeType } from '@editorx/pm/model'
+import { canJoin, findWrapping } from '@editorx/pm/transform'
 
 import type { Editor } from '../Editor.js'
 import type { InputRuleFinder } from '../InputRule.js'
@@ -20,7 +20,7 @@ import { callOrReturn } from '../utilities/callOrReturn.js'
  * two nodes. You can pass a join predicate, which takes a regular
  * expression match and the node before the wrapped node, and can
  * return a boolean to indicate whether a join should happen.
- * @see https://tiptap.dev/docs/editor/extensions/custom-extensions/extend-existing#input-rules
+ * @see https://editorx.dev/docs/editor/extensions/custom-extensions/extend-existing#input-rules
  */
 export function wrappingInputRule(config: {
   find: InputRuleFinder

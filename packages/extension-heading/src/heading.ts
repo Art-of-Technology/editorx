@@ -1,4 +1,4 @@
-import { mergeAttributes, Node, textblockTypeInputRule } from '@tiptap/core'
+import { mergeAttributes, Node, textblockTypeInputRule } from '@editorx/core'
 
 /**
  * The heading level options.
@@ -21,7 +21,7 @@ export interface HeadingOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     heading: {
       /**
@@ -42,7 +42,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create headings.
- * @see https://www.tiptap.dev/api/nodes/heading
+ * @see https://editorx.dev/api/nodes/heading
  */
 export const Heading = Node.create<HeadingOptions>({
   name: 'heading',

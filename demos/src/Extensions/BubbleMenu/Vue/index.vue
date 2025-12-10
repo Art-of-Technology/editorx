@@ -55,10 +55,10 @@
 </template>
 
 <script>
-import { findParentNode, posToDOMRect } from '@tiptap/core'
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent } from '@tiptap/vue-3'
-import { BubbleMenu } from '@tiptap/vue-3/menus'
+import { findParentNode, posToDOMRect } from '@editorx/core'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent } from '@editorx/vue-3'
+import { BubbleMenu } from '@editorx/vue-3/menus'
 
 export default {
   components: {
@@ -133,7 +133,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

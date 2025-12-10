@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-font-family",
-  "description": "font family extension for tiptap",
+  "name": "@editorx/extension-font-family",
+  "description": "font family extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev",
+  "homepage": "https://editorx.dev",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,14 +31,14 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/extension-text-style": "workspace:^"
+    "@editorx/extension-text-style": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/extension-text-style": "workspace:^"
+    "@editorx/extension-text-style": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-font-family"
   },
   "scripts": {

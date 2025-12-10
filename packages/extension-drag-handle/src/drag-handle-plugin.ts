@@ -1,9 +1,9 @@
 import { type ComputePositionConfig, type VirtualElement, computePosition } from '@floating-ui/dom'
-import type { Editor } from '@tiptap/core'
-import { isChangeOrigin } from '@tiptap/extension-collaboration'
-import type { Node } from '@tiptap/pm/model'
-import { type EditorState, type Transaction, Plugin, PluginKey } from '@tiptap/pm/state'
-import type { EditorView } from '@tiptap/pm/view'
+import type { Editor } from '@editorx/core'
+import { isChangeOrigin } from '@editorx/extension-collaboration'
+import type { Node } from '@editorx/pm/model'
+import { type EditorState, type Transaction, Plugin, PluginKey } from '@editorx/pm/state'
+import type { EditorView } from '@editorx/pm/view'
 import {
   absolutePositionToRelativePosition,
   relativePositionToAbsolutePosition,

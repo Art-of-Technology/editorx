@@ -1,11 +1,11 @@
 import './styles.scss'
 
-import Code from '@tiptap/extension-code'
-import Document from '@tiptap/extension-document'
-import Link from '@tiptap/extension-link'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import { EditorContent, useEditor, useEditorState } from '@tiptap/react'
+import Code from '@editorx/extension-code'
+import Document from '@editorx/extension-document'
+import Link from '@editorx/extension-link'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import { EditorContent, useEditor, useEditorState } from '@editorx/react'
 import React, { useCallback } from 'react'
 
 export default () => {

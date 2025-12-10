@@ -1,4 +1,4 @@
-import { Extension } from '@tiptap/core'
+import { Extension } from '@editorx/core'
 
 import type { TableCellOptions } from '../cell/index.js'
 import { TableCell } from '../cell/index.js'
@@ -35,7 +35,7 @@ export interface TableKitOptions {
 /**
  * The table kit is a collection of table editor extensions.
  *
- * It’s a good starting point for building your own table in Tiptap.
+ * It’s a good starting point for building your own table in EditorX.
  */
 export const TableKit = Extension.create<TableKitOptions>({
   name: 'tableKit',

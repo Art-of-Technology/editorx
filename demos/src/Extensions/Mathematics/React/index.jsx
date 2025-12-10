@@ -1,9 +1,9 @@
 import 'katex/dist/katex.min.css'
 import './styles.scss'
 
-import Math, { migrateMathStrings } from '@tiptap/extension-mathematics'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import Math, { migrateMathStrings } from '@editorx/extension-mathematics'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React, { useCallback } from 'react'
 
 export default () => {

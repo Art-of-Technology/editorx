@@ -1,5 +1,5 @@
-/** @jsxImportSource @tiptap/core */
-import { mergeAttributes, Node, wrappingInputRule } from '@tiptap/core'
+/** @jsxImportSource @editorx/core */
+import { mergeAttributes, Node, wrappingInputRule } from '@editorx/core'
 
 export interface BlockquoteOptions {
   /**
@@ -10,7 +10,7 @@ export interface BlockquoteOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     blockQuote: {
       /**
@@ -36,7 +36,7 @@ export const inputRegex = /^\s*>\s$/
 
 /**
  * This extension allows you to create blockquotes.
- * @see https://tiptap.dev/api/nodes/blockquote
+ * @see https://editorx.dev/api/nodes/blockquote
  */
 export const Blockquote = Node.create<BlockquoteOptions>({
   name: 'blockquote',

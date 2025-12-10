@@ -4,7 +4,7 @@ context('/src/Examples/Savvy/React/', () => {
   })
 
   beforeEach(() => {
-    cy.get('.tiptap').then(([{ editor }]) => {
+    cy.get('.editorx').then(([{ editor }]) => {
       editor.commands.clearContent()
     })
   })
@@ -24,11 +24,11 @@ context('/src/Examples/Savvy/React/', () => {
 
   tests.forEach(test => {
     it(`should parse ${test[0]} correctly`, () => {
-      cy.get('.tiptap').type(`${test[0]} `).should('contain', test[1])
+      cy.get('.editorx').type(`${test[0]} `).should('contain', test[1])
     })
   })
 
   it('should parse hex colors correctly', () => {
-    cy.get('.tiptap').type('#FD9170').find('.color')
+    cy.get('.editorx').type('#FD9170').find('.color')
   })
 })

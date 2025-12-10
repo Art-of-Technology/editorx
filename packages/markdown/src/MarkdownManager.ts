@@ -12,7 +12,7 @@ import {
   flattenExtensions,
   generateJSON,
   getExtensionField,
-} from '@tiptap/core'
+} from '@editorx/core'
 import { type Lexer, type Token, type TokenizerExtension, marked } from 'marked'
 
 import {
@@ -40,7 +40,7 @@ export class MarkdownManager {
    * @param options.marked Optional marked instance to use (injected).
    * @param options.markedOptions Optional options to pass to marked.setOptions
    * @param options.indentation Indentation settings (style and size).
-   * @param options.extensions An array of Tiptap extensions to register for markdown parsing and rendering.
+   * @param options.extensions An array of EditorX extensions to register for markdown parsing and rendering.
    */
   constructor(options?: {
     marked?: typeof marked
@@ -91,7 +91,7 @@ export class MarkdownManager {
   }
 
   /**
-   * Register a Tiptap extension (Node/Mark/Extension). This will read
+   * Register an EditorX extension (Node/Mark/Extension). This will read
    * `markdownName`, `parseMarkdown`, `renderMarkdown` and `priority` from the
    * extension config (using the same resolution used across the codebase).
    */
@@ -266,7 +266,7 @@ export class MarkdownManager {
   }
 
   /**
-   * Parse markdown string into Tiptap JSON document using registered extension handlers.
+   * Parse markdown string into EditorX JSON document using registered extension handlers.
    */
   parse(markdown: string): JSONContent {
     if (!this.hasMarked()) {
@@ -276,7 +276,7 @@ export class MarkdownManager {
     // Use marked to tokenize the markdown
     const tokens = this.markedInstance.lexer(markdown)
 
-    // Convert tokens to Tiptap JSON
+    // Convert tokens to EditorX JSON
     const content = this.parseTokens(tokens)
 
     // Return a document node containing the parsed content
@@ -287,7 +287,7 @@ export class MarkdownManager {
   }
 
   /**
-   * Convert an array of marked tokens into Tiptap JSON nodes using registered extension handlers.
+   * Convert an array of marked tokens into EditorX JSON nodes using registered extension handlers.
    */
   private parseTokens(tokens: MarkdownToken[]): JSONContent[] {
     return tokens
@@ -297,7 +297,7 @@ export class MarkdownManager {
   }
 
   /**
-   * Parse a single token into Tiptap JSON using the appropriate registered handler.
+   * Parse a single token into EditorX JSON using the appropriate registered handler.
    */
   private parseToken(token: MarkdownToken): JSONContent | JSONContent[] | null {
     if (!token.type) {
@@ -978,7 +978,7 @@ export class MarkdownManager {
     }
 
     // Use a unique placeholder that's extremely unlikely to appear in real content
-    const placeholder = '\uE000__TIPTAP_MARKDOWN_PLACEHOLDER__\uE001'
+    const placeholder = '\uE000__EDITORX_MARKDOWN_PLACEHOLDER__\uE001'
 
     // For most marks, we can extract the opening syntax by rendering a simple case
     const syntheticNode: JSONContent = {
@@ -1017,7 +1017,7 @@ export class MarkdownManager {
     }
 
     // Use a unique placeholder that's extremely unlikely to appear in real content
-    const placeholder = '\uE000__TIPTAP_MARKDOWN_PLACEHOLDER__\uE001'
+    const placeholder = '\uE000__EDITORX_MARKDOWN_PLACEHOLDER__\uE001'
 
     const syntheticNode: JSONContent = {
       type: markType,

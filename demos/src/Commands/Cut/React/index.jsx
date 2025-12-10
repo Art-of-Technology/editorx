@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import { Color, TextStyle } from '@tiptap/extension-text-style'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import { Color, TextStyle } from '@editorx/extension-text-style'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React, { useCallback } from 'react'
 
 const MenuBar = ({ editor }) => {

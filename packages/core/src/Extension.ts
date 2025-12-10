@@ -7,7 +7,7 @@ export interface ExtensionConfig<Options = any, Storage = any>
 
 /**
  * The Extension class is the base class for all extensions.
- * @see https://tiptap.dev/api/extensions#create-a-new-extension
+ * @see https://editorx.dev/api/extensions#create-a-new-extension
  */
 export class Extension<Options = any, Storage = any> extends Extendable<
   Options,

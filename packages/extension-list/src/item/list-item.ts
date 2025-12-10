@@ -1,4 +1,4 @@
-import { mergeAttributes, Node, renderNestedMarkdownContent } from '@tiptap/core'
+import { mergeAttributes, Node, renderNestedMarkdownContent } from '@editorx/core'
 
 export interface ListItemOptions {
   /**
@@ -25,7 +25,7 @@ export interface ListItemOptions {
 
 /**
  * This extension allows you to create list items.
- * @see https://www.tiptap.dev/api/nodes/list-item
+ * @see https://editorx.dev/api/nodes/list-item
  */
 export const ListItem = Node.create<ListItemOptions>({
   name: 'listItem',

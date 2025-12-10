@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-invisible-characters",
-  "description": "invisible characters extension for tiptap",
+  "name": "@editorx/extension-invisible-characters",
+  "description": "invisible characters extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev/docs/editor/extensions/functionality/invisiblecharacters",
+  "homepage": "https://editorx.dev/docs/editor/extensions/functionality/invisiblecharacters",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,18 +31,18 @@
     "dist"
   ],
   "devDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/extension-text-style": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/extension-text-style": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "peerDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/extension-text-style": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/extension-text-style": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-invisible-characters"
   },
   "scripts": {

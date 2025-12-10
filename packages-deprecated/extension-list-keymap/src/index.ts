@@ -1,6 +1,6 @@
-import { ListKeymap } from '@tiptap/extension-list'
+import { ListKeymap } from '@editorx/extension-list'
 
-export type { ListKeymapOptions } from '@tiptap/extension-list'
-export { listHelpers, ListKeymap } from '@tiptap/extension-list'
+export type { ListKeymapOptions } from '@editorx/extension-list'
+export { listHelpers, ListKeymap } from '@editorx/extension-list'
 
 export default ListKeymap

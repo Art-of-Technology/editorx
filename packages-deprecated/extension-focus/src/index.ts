@@ -1,6 +1,6 @@
-import { Focus } from '@tiptap/extensions'
+import { Focus } from '@editorx/extensions'
 
-export type { FocusOptions } from '@tiptap/extensions'
-export { Focus } from '@tiptap/extensions'
+export type { FocusOptions } from '@editorx/extensions'
+export { Focus } from '@editorx/extensions'
 
 export default Focus

@@ -13,8 +13,8 @@ export type DOMOutputSpecArray =
   | [string, Attributes, DOMOutputSpecArray | 0]
   | [string, DOMOutputSpecArray]
 
-// JSX types for Tiptap's JSX runtime
-// These types only apply when using @jsxImportSource @tiptap/core
+// JSX types for EditorX's JSX runtime
+// These types only apply when using @jsxImportSource @editorx/core
 // eslint-disable-next-line @typescript-eslint/no-namespace
 export namespace JSX {
   export type Element = DOMOutputSpecArray

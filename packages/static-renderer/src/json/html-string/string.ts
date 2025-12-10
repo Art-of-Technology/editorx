@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import type { MarkType, NodeType } from '@tiptap/core'
+import type { MarkType, NodeType } from '@editorx/core'
 
-import type { TiptapStaticRendererOptions } from '../renderer.js'
-import { TiptapStaticRenderer } from '../renderer.js'
+import type { EditorXStaticRendererOptions } from '../renderer.js'
+import { EditorXStaticRenderer } from '../renderer.js'
 
 export function renderJSONContentToString<
   /**
@@ -17,8 +17,8 @@ export function renderJSONContentToString<
     marks?: readonly TMarkType[]
     type: string | { name: string }
   } = NodeType,
->(options: TiptapStaticRendererOptions<string, TMarkType, TNodeType>) {
-  return TiptapStaticRenderer(ctx => {
+>(options: EditorXStaticRendererOptions<string, TMarkType, TNodeType>) {
+  return EditorXStaticRenderer(ctx => {
     return ctx.component(ctx.props as any)
   }, options)
 }

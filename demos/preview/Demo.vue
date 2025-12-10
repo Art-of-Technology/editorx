@@ -68,7 +68,7 @@
 </template>
 
 <script>
-import { getDebugJSON } from '@tiptap/core'
+import { getDebugJSON } from '@editorx/core'
 
 import DemoFrame from './DemoFrame.vue'
 import Shiki from './Shiki.vue'
@@ -135,7 +135,7 @@ export default {
     },
 
     githubUrl() {
-      return `https://github.com/ueberdosis/tiptap/tree/main/demos/src/${this.name}`
+      return `https://github.com/ueberdosis/editorx/tree/main/demos/src/${this.name}`
     },
 
     source() {

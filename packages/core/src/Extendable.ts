@@ -1,4 +1,4 @@
-import type { Plugin } from '@tiptap/pm/state'
+import type { Plugin } from '@editorx/pm/state'
 
 import type { Editor } from './Editor.js'
 import { getExtensionField } from './helpers/getExtensionField.js'
@@ -54,7 +54,7 @@ export interface ExtendableConfig<
 
   /**
    * This method will add options to this extension
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#settings
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#settings
    * @example
    * addOptions() {
    *  return {
@@ -66,7 +66,7 @@ export interface ExtendableConfig<
 
   /**
    * The default storage this extension can save data to.
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#storage
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#storage
    * @example
    * defaultStorage: {
    *   prefetchedUsers: [],
@@ -77,7 +77,7 @@ export interface ExtendableConfig<
 
   /**
    * This function adds globalAttributes to specific nodes.
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#global-attributes
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#global-attributes
    * @example
    * addGlobalAttributes() {
    *   return [
@@ -111,7 +111,7 @@ export interface ExtendableConfig<
 
   /**
    * This function adds commands to the editor
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#commands
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#commands
    * @example
    * addCommands() {
    *   return {
@@ -130,7 +130,7 @@ export interface ExtendableConfig<
 
   /**
    * This function registers keyboard shortcuts.
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#keyboard-shortcuts
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#keyboard-shortcuts
    * @example
    * addKeyboardShortcuts() {
    *   return {
@@ -151,7 +151,7 @@ export interface ExtendableConfig<
 
   /**
    * This function adds input rules to the editor.
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#input-rules
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#input-rules
    * @example
    * addInputRules() {
    *   return [
@@ -173,7 +173,7 @@ export interface ExtendableConfig<
 
   /**
    * This function adds paste rules to the editor.
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#paste-rules
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#paste-rules
    * @example
    * addPasteRules() {
    *   return [
@@ -195,7 +195,7 @@ export interface ExtendableConfig<
 
   /**
    * This function adds Prosemirror plugins to the editor
-   * @see https://tiptap.dev/docs/editor/guide/custom-extensions#prosemirror-plugins
+   * @see https://editorx.dev/docs/editor/guide/custom-extensions#prosemirror-plugins
    * @example
    * addProseMirrorPlugins() {
    *   return [

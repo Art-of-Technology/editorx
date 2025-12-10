@@ -1,6 +1,6 @@
-import type { Editor } from '@tiptap/core'
-import { Extension } from '@tiptap/core'
-import type { Node as TiptapNode } from '@tiptap/pm/model'
+import type { Editor } from '@editorx/core'
+import { Extension } from '@editorx/core'
+import type { Node as EditorXNode } from '@editorx/pm/model'
 import { v4 as uuidv4 } from 'uuid'
 
 import { TableOfContentsPlugin } from './plugin.js'
@@ -26,7 +26,7 @@ const addTocActiveStatesAndGetItems = (
   },
 ) => {
   const { editor } = options
-  const headlines: Array<{ node: TiptapNode; pos: number }> = []
+  const headlines: Array<{ node: EditorXNode; pos: number }> = []
   const scrolledOverIds: string[] = []
   let activeId: string | null = null
 
@@ -83,7 +83,7 @@ const setTocData = (options: {
     return
   }
 
-  const headlines: Array<{ node: TiptapNode; pos: number }> = []
+  const headlines: Array<{ node: EditorXNode; pos: number }> = []
 
   let anchors: TableOfContentDataItem[] = []
   const anchorEls: Array<HTMLHeadingElement | HTMLElement> = []
@@ -272,7 +272,7 @@ export const TableOfContents = Extension.create<TableOfContentsOptions, TableOfC
 
     if (this.options.scrollParent && typeof this.options.scrollParent !== 'function') {
       console.warn(
-        "[Tiptap Table of Contents Deprecation Notice]: The 'scrollParent' option must now be provided as a callback function that returns the 'scrollParent' element. The ability to pass this option directly will be deprecated in future releases.",
+        "[EditorX Table of Contents Deprecation Notice]: The 'scrollParent' option must now be provided as a callback function that returns the 'scrollParent' element. The ability to pass this option directly will be deprecated in future releases.",
       )
     }
 

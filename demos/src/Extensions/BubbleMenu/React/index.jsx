@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import { EditorContent, findParentNode, posToDOMRect, useEditor, useEditorState } from '@tiptap/react'
-import { BubbleMenu } from '@tiptap/react/menus'
-import StarterKit from '@tiptap/starter-kit'
+import { EditorContent, findParentNode, posToDOMRect, useEditor, useEditorState } from '@editorx/react'
+import { BubbleMenu } from '@editorx/react/menus'
+import StarterKit from '@editorx/starter-kit'
 import React, { useEffect } from 'react'
 
 export default () => {

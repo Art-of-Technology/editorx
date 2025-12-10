@@ -1,10 +1,10 @@
 import './styles.scss'
 
-import Document from '@tiptap/extension-document'
-import Paragraph from '@tiptap/extension-paragraph'
-import Text from '@tiptap/extension-text'
-import Youtube from '@tiptap/extension-youtube'
-import { EditorContent, useEditor } from '@tiptap/react'
+import Document from '@editorx/extension-document'
+import Paragraph from '@editorx/extension-paragraph'
+import Text from '@editorx/extension-text'
+import Youtube from '@editorx/extension-youtube'
+import { EditorContent, useEditor } from '@editorx/react'
 import React from 'react'
 
 const MenuBar = ({ editor }) => {

@@ -1,11 +1,11 @@
-import { lift as originalLift } from '@tiptap/pm/commands'
-import type { NodeType } from '@tiptap/pm/model'
+import { lift as originalLift } from '@editorx/pm/commands'
+import type { NodeType } from '@editorx/pm/model'
 
 import { getNodeType } from '../helpers/getNodeType.js'
 import { isNodeActive } from '../helpers/isNodeActive.js'
 import type { RawCommands } from '../types.js'
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     lift: {
       /**

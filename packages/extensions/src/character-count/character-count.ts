@@ -1,6 +1,6 @@
-import { Extension } from '@tiptap/core'
-import type { Node as ProseMirrorNode } from '@tiptap/pm/model'
-import { Plugin, PluginKey } from '@tiptap/pm/state'
+import { Extension } from '@editorx/core'
+import type { Node as ProseMirrorNode } from '@editorx/pm/model'
+import { Plugin, PluginKey } from '@editorx/pm/state'
 
 export interface CharacterCountOptions {
   /**
@@ -47,7 +47,7 @@ export interface CharacterCountStorage {
   words: (options?: { node?: ProseMirrorNode }) => number
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Storage {
     characterCount: CharacterCountStorage
   }
@@ -55,7 +55,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to count the characters and words of your document.
- * @see https://tiptap.dev/api/extensions/character-count
+ * @see https://editorx.dev/api/extensions/character-count
  */
 export const CharacterCount = Extension.create<CharacterCountOptions, CharacterCountStorage>({
   name: 'characterCount',

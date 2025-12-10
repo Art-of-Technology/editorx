@@ -1,4 +1,4 @@
-import { Mark, mergeAttributes } from '@tiptap/core'
+import { Mark, mergeAttributes } from '@editorx/core'
 
 export interface UnderlineOptions {
   /**
@@ -9,7 +9,7 @@ export interface UnderlineOptions {
   HTMLAttributes: Record<string, any>
 }
 
-declare module '@tiptap/core' {
+declare module '@editorx/core' {
   interface Commands<ReturnType> {
     underline: {
       /**
@@ -33,7 +33,7 @@ declare module '@tiptap/core' {
 
 /**
  * This extension allows you to create underline text.
- * @see https://www.tiptap.dev/api/marks/underline
+ * @see https://editorx.dev/api/marks/underline
  */
 export const Underline = Mark.create<UnderlineOptions>({
   name: 'underline',

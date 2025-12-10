@@ -1,4 +1,4 @@
-import { Extension, textInputRule } from '@tiptap/core'
+import { Extension, textInputRule } from '@editorx/core'
 
 export interface TypographyOptions {
   /**
@@ -268,7 +268,7 @@ export const threeQuarters = (override?: string) =>
 
 /**
  * This extension allows you to add typography replacements for specific characters.
- * @see https://www.tiptap.dev/api/extensions/typography
+ * @see https://editorx.dev/api/extensions/typography
  */
 export const Typography = Extension.create<TypographyOptions>({
   name: 'typography',

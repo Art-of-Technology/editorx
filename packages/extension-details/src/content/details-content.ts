@@ -1,6 +1,6 @@
-import { createBlockMarkdownSpec, defaultBlockAt, findParentNode, mergeAttributes, Node } from '@tiptap/core'
-import { Selection } from '@tiptap/pm/state'
-import type { ViewMutationRecord } from '@tiptap/pm/view'
+import { createBlockMarkdownSpec, defaultBlockAt, findParentNode, mergeAttributes, Node } from '@editorx/core'
+import { Selection } from '@editorx/pm/state'
+import type { ViewMutationRecord } from '@editorx/pm/view'
 
 export interface DetailsContentOptions {
   /**

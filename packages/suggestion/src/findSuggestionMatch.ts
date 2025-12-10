@@ -1,6 +1,6 @@
-import type { Range } from '@tiptap/core'
-import { escapeForRegEx } from '@tiptap/core'
-import type { ResolvedPos } from '@tiptap/pm/model'
+import type { Range } from '@editorx/core'
+import { escapeForRegEx } from '@editorx/core'
+import type { ResolvedPos } from '@editorx/pm/model'
 
 export interface Trigger {
   char: string

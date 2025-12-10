@@ -23,8 +23,8 @@
 </template>
 
 <script>
-import StarterKit from '@tiptap/starter-kit'
-import { Editor, EditorContent, Extension } from '@tiptap/vue-3'
+import StarterKit from '@editorx/starter-kit'
+import { Editor, EditorContent, Extension } from '@editorx/vue-3'
 
 const CustomKeyboardShortcutExtension = Extension.create({
   name: 'customKeyboardShortcuts',
@@ -98,7 +98,7 @@ export default {
 
 <style lang="scss">
 /* Basic editor styles */
-.tiptap {
+.editorx {
   :first-child {
     margin-top: 0;
   }

@@ -1,8 +1,8 @@
 import './styles.scss'
 
-import Image from '@tiptap/extension-image'
-import { EditorContent, useEditor } from '@tiptap/react'
-import StarterKit from '@tiptap/starter-kit'
+import Image from '@editorx/extension-image'
+import { EditorContent, useEditor } from '@editorx/react'
+import StarterKit from '@editorx/starter-kit'
 import React, { useCallback, useState } from 'react'
 
 const mapNodePosToString = nodePos =>

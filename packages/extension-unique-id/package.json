@@ -1,16 +1,16 @@
 {
-  "name": "@tiptap/extension-unique-id",
-  "description": "unique id extension for tiptap",
+  "name": "@editorx/extension-unique-id",
+  "description": "unique id extension for EditorX",
   "version": "3.13.0",
-  "homepage": "https://tiptap.dev/api/extensions/unique-id",
+  "homepage": "https://editorx.dev/api/extensions/unique-id",
   "keywords": [
-    "tiptap",
-    "tiptap extension"
+    "editorx",
+    "editorx extension"
   ],
   "license": "MIT",
   "funding": {
     "type": "github",
-    "url": "https://github.com/sponsors/ueberdosis"
+    "url": "https://github.com/sponsors/your-org"
   },
   "type": "module",
   "exports": {
@@ -31,20 +31,20 @@
     "dist"
   ],
   "peerDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^"
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^"
   },
   "dependencies": {
     "uuid": "^10.0.0"
   },
   "devDependencies": {
-    "@tiptap/core": "workspace:^",
-    "@tiptap/pm": "workspace:^",
+    "@editorx/core": "workspace:^",
+    "@editorx/pm": "workspace:^",
     "@types/uuid": "^10.0.0"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ueberdosis/tiptap",
+    "url": "https://github.com/your-org/editorx",
     "directory": "packages/extension-unique-id"
   },
   "scripts": {
